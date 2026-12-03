@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="698" viewBox="0 0 1200 698" role="img" aria-labelledby="t d">
+<title id="t">X25519MLKEM768 rate by category, 200 well-known hosts</title>
+<desc id="d">US government &amp; standards: 20 of 22 negotiated X25519MLKEM768; Banks &amp; payments: 37 of 44 negotiated X25519MLKEM768; Crypto: 17 of 17 negotiated X25519MLKEM768; PQ / quantum &amp; security vendors: 25 of 30 negotiated X25519MLKEM768; Privacy &amp; security products: 23 of 26 negotiated X25519MLKEM768; AI labs &amp; developer infra: 22 of 29 negotiated X25519MLKEM768; Consumer &amp; media: 14 of 16 negotiated X25519MLKEM768; Healthcare &amp; telecom: 14 of 16 negotiated X25519MLKEM768</desc>
+<rect x="0.5" y="0.5" width="1199" height="697" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<text x="60.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" text-anchor="start">Post-quantum key exchange by category</text>
+<text x="60.0" y="104.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#59636e" text-anchor="start">Hosts that negotiated X25519MLKEM768  ·  scan 2026-12-03 UTC  ·  github.com/OjasMor/pq-tls-audit</text>
+<circle cx="68.0" cy="145.0" r="8" fill="#2da44e"/>
+<path d="M64.4 145.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.0" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">negotiated</text>
+<circle cx="203.2" cy="145.0" r="8" fill="#e8604c"/>
+<path d="M199.6 145.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="217.2" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">classical only, TLS 1.3</text>
+<path d="M427.9 137.0 L435.9 151.4 L419.9 151.4 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M427.9 142.2 v4.4" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="427.9" cy="148.8" r="1.2" fill="#ffffff"/>
+<text x="441.9" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">classical only, TLS 1.2 only</text>
+<circle cx="688.5" cy="145.0" r="7.2" fill="none" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2.4 2"/>
+<text x="688.5" y="148.6" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#57606a" text-anchor="middle">?</text>
+<text x="702.5" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">error</text>
+<text x="60.0" y="216.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">US government &amp; standards</text>
+<clipPath id="c0"><rect x="370.0" y="196.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c0)">
+<rect x="370.0" y="196.0" width="590.9" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="960.9" y="196.0" width="59.1" height="28.0" rx="0" fill="#d4a017"/>
+<line x1="960.9" y1="196.0" x2="960.9" y2="224.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="216.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">91%</text>
+<text x="1140.0" y="216.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">20 / 22</text>
+<text x="60.0" y="268.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Banks &amp; payments</text>
+<clipPath id="c1"><rect x="370.0" y="248.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c1)">
+<rect x="370.0" y="248.0" width="546.6" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="916.6" y="248.0" width="59.1" height="28.0" rx="0" fill="#e8604c"/>
+<line x1="916.6" y1="248.0" x2="916.6" y2="276.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="975.7" y="248.0" width="44.3" height="28.0" rx="0" fill="#d4a017"/>
+<line x1="975.7" y1="248.0" x2="975.7" y2="276.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="268.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">84%</text>
+<text x="1140.0" y="268.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">37 / 44</text>
+<text x="60.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Crypto</text>
+<clipPath id="c2"><rect x="370.0" y="300.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c2)">
+<rect x="370.0" y="300.0" width="650.0" height="28.0" rx="0" fill="#2da44e"/>
+</g>
+<text x="382.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">100%</text>
+<text x="1140.0" y="320.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">17 / 17</text>
+<text x="60.0" y="372.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">PQ / quantum &amp; security vendors</text>
+<clipPath id="c3"><rect x="370.0" y="352.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c3)">
+<rect x="370.0" y="352.0" width="541.7" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="911.7" y="352.0" width="65.0" height="28.0" rx="0" fill="#e8604c"/>
+<line x1="911.7" y1="352.0" x2="911.7" y2="380.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="976.7" y="352.0" width="21.7" height="28.0" rx="0" fill="#d4a017"/>
+<line x1="976.7" y1="352.0" x2="976.7" y2="380.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="998.3" y="352.0" width="21.7" height="28.0" rx="0" fill="#afb8c1"/>
+<line x1="998.3" y1="352.0" x2="998.3" y2="380.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="372.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">83%</text>
+<text x="1140.0" y="372.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">25 / 30</text>
+<text x="60.0" y="424.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Privacy &amp; security products</text>
+<clipPath id="c4"><rect x="370.0" y="404.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c4)">
+<rect x="370.0" y="404.0" width="575.0" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="945.0" y="404.0" width="75.0" height="28.0" rx="0" fill="#e8604c"/>
+<line x1="945.0" y1="404.0" x2="945.0" y2="432.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="424.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">88%</text>
+<text x="1140.0" y="424.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">23 / 26</text>
+<text x="60.0" y="476.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">AI labs &amp; developer infra</text>
+<clipPath id="c5"><rect x="370.0" y="456.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c5)">
+<rect x="370.0" y="456.0" width="493.1" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="863.1" y="456.0" width="134.5" height="28.0" rx="0" fill="#e8604c"/>
+<line x1="863.1" y1="456.0" x2="863.1" y2="484.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="997.6" y="456.0" width="22.4" height="28.0" rx="0" fill="#d4a017"/>
+<line x1="997.6" y1="456.0" x2="997.6" y2="484.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="476.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">76%</text>
+<text x="1140.0" y="476.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">22 / 29</text>
+<text x="60.0" y="528.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Consumer &amp; media</text>
+<clipPath id="c6"><rect x="370.0" y="508.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c6)">
+<rect x="370.0" y="508.0" width="568.8" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="938.8" y="508.0" width="81.2" height="28.0" rx="0" fill="#e8604c"/>
+<line x1="938.8" y1="508.0" x2="938.8" y2="536.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="528.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">88%</text>
+<text x="1140.0" y="528.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">14 / 16</text>
+<text x="60.0" y="580.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Healthcare &amp; telecom</text>
+<clipPath id="c7"><rect x="370.0" y="560.0" width="650.0" height="28.0" rx="7"/></clipPath>
+<g clip-path="url(#c7)">
+<rect x="370.0" y="560.0" width="568.8" height="28.0" rx="0" fill="#2da44e"/>
+<rect x="938.8" y="560.0" width="81.2" height="28.0" rx="0" fill="#d4a017"/>
+<line x1="938.8" y1="560.0" x2="938.8" y2="588.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="382.0" y="580.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">88%</text>
+<text x="1140.0" y="580.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="17" font-weight="600" fill="#1f2328" text-anchor="end">14 / 16</text>
+<line x1="60" y1="634.0" x2="1140" y2="634.0" stroke="#d8dee4"/>
+<text x="60.0" y="666.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Exact hostnames tested; single scan on 2026-12-03; classical key exchange is not known to be broken. One vantage point, one IP per host.</text>
+</svg>

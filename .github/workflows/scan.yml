@@ -1,0 +1,72 @@
+# Re-run the PQ TLS audit from a GitHub-hosted runner (a second vantage point).
+# Manual trigger only. No secrets are used. Results are uploaded as an artifact;
+# nothing is committed back to the repository.
+name: pq-scan
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      # go.mod pins go 1.27.4, which has tls.X25519MLKEM768 and ConnectionState.CurveID.
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Toolchain versions
+        run: |
+          go version
+          openssl version
+
+      - name: Unit tests (loopback only, no external network)
+        continue-on-error: true
+        run: go test -count=1 ./...
+
+      # Full scan: web hosts, port-25 MX probes (may be blocked on the runner;
+      # recorded as "not testable" in that case), 587/993 mail surfaces.
+      # -overwrite only matters if a results-github-actions.json was committed.
+      - name: Scan
+        run: go run . -vantage github-actions -overwrite
+
+      - name: OpenSSL X25519MLKEM768 checks (Microsoft hosts)
+        # These hosts are expected to drop a PQ-only hello, so failures here
+        # are data, not job failures.
+        continue-on-error: true
+        run: |
+          LOG=openssl-checks-github-actions.log
+          {
+            echo "# $(openssl version)"
+            echo "# runner: ${RUNNER_OS:-?} ${RUNNER_ARCH:-?}  $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          } | tee "$LOG"
+          if ! openssl list -tls-groups 2>/dev/null | tr ':' '\n' | grep -qx X25519MLKEM768; then
+            echo "SKIPPED: this OpenSSL does not list X25519MLKEM768 (needs OpenSSL 3.5+)" | tee -a "$LOG"
+            exit 0
+          fi
+          for host in login.microsoftonline.com graph.microsoft.com management.azure.com; do
+            for groups in X25519MLKEM768 X25519MLKEM768:X25519:P-256; do
+              echo "=== $host:443 [-groups $groups] $(date -u +%Y-%m-%dT%H:%M:%SZ)" | tee -a "$LOG"
+              timeout 15 openssl s_client -connect "$host:443" -servername "$host" \
+                -groups "$groups" -brief </dev/null 2>&1 \
+                | grep -Ev '^(depth|verify return)' | head -15 | tee -a "$LOG" || true
+              sleep 2
+            done
+          done
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pq-scan-github-actions
+          path: |
+            results-github-actions.json
+            RESULTS-github-actions.md
+            openssl-checks-github-actions.log
+          if-no-files-found: warn

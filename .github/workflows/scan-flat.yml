@@ -1,0 +1,43 @@
+# Re-run a flat (port 443 only) host list from a GitHub-hosted runner, as a
+# second vantage point. Manual trigger only. No secrets. Results are uploaded
+# as an artifact; nothing is committed back.
+name: pq-scan-flat
+
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: Flat targets file in the repo
+        required: true
+        default: targets-famous.json
+      vantage:
+        description: Vantage label used in output file names
+        required: true
+        default: famous-github-actions
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Scan
+        env:
+          TARGETS: ${{ inputs.targets }}
+          VANTAGE: ${{ inputs.vantage }}
+        run: go run . -targets "$TARGETS" -vantage "$VANTAGE" -overwrite
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pq-scan-${{ inputs.vantage }}
+          path: |
+            results-${{ inputs.vantage }}.json
+            RESULTS-${{ inputs.vantage }}.md
+          if-no-files-found: warn

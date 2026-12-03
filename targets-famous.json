@@ -1,0 +1,1205 @@
+{
+  "_comment": "Well-known public hostnames only, port 443 only. Homepage plus, where an obvious documented one exists, the login/API/app host. Flat (category, name, surface, host) layout: main.go detects the 'hosts' key and runs HTTPS probes only (never mail ports). All hosts confirmed to resolve on 2026-12-03 via dig (DNS only, no HTTP).",
+  "hosts": [
+    {
+      "category": "US government & standards",
+      "name": "NSA",
+      "surface": "homepage",
+      "host": "www.nsa.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "CISA",
+      "surface": "homepage",
+      "host": "www.cisa.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "White House",
+      "surface": "homepage",
+      "host": "www.whitehouse.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "NIST",
+      "surface": "homepage",
+      "host": "www.nist.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "NIST CSRC",
+      "surface": "homepage",
+      "host": "csrc.nist.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "Login.gov",
+      "surface": "homepage",
+      "host": "login.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "Login.gov",
+      "surface": "login",
+      "host": "secure.login.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "IRS",
+      "surface": "homepage",
+      "host": "www.irs.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "IRS",
+      "surface": "login",
+      "host": "sa.www4.irs.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "SSA",
+      "surface": "homepage",
+      "host": "www.ssa.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "SSA",
+      "surface": "login",
+      "host": "secure.ssa.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "DoD",
+      "surface": "homepage",
+      "host": "www.defense.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "FBI",
+      "surface": "homepage",
+      "host": "www.fbi.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "Treasury",
+      "surface": "homepage",
+      "host": "home.treasury.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "DHS",
+      "surface": "homepage",
+      "host": "www.dhs.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "SEC",
+      "surface": "homepage",
+      "host": "www.sec.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "Federal Reserve Board",
+      "surface": "homepage",
+      "host": "www.federalreserve.gov"
+    },
+    {
+      "category": "US government & standards",
+      "name": "UK NCSC",
+      "surface": "homepage",
+      "host": "www.ncsc.gov.uk"
+    },
+    {
+      "category": "US government & standards",
+      "name": "GOV.UK",
+      "surface": "homepage",
+      "host": "www.gov.uk"
+    },
+    {
+      "category": "US government & standards",
+      "name": "Germany BSI",
+      "surface": "homepage",
+      "host": "www.bsi.bund.de"
+    },
+    {
+      "category": "US government & standards",
+      "name": "Canada Cyber Centre",
+      "surface": "homepage",
+      "host": "www.cyber.gc.ca"
+    },
+    {
+      "category": "US government & standards",
+      "name": "France ANSSI",
+      "surface": "homepage",
+      "host": "cyber.gouv.fr"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "JPMorgan Chase",
+      "surface": "homepage",
+      "host": "www.chase.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "JPMorgan Chase",
+      "surface": "login",
+      "host": "secure.chase.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "JPMorgan Chase",
+      "surface": "corporate",
+      "host": "www.jpmorgan.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Bank of America",
+      "surface": "homepage",
+      "host": "www.bankofamerica.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Bank of America",
+      "surface": "login",
+      "host": "secure.bankofamerica.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Wells Fargo",
+      "surface": "homepage",
+      "host": "www.wellsfargo.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Wells Fargo",
+      "surface": "login",
+      "host": "connect.secure.wellsfargo.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Citi",
+      "surface": "homepage",
+      "host": "www.citi.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Citi",
+      "surface": "login",
+      "host": "online.citi.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Goldman Sachs",
+      "surface": "homepage",
+      "host": "www.goldmansachs.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Morgan Stanley",
+      "surface": "homepage",
+      "host": "www.morganstanley.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "U.S. Bank",
+      "surface": "homepage",
+      "host": "www.usbank.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "U.S. Bank",
+      "surface": "login",
+      "host": "onlinebanking.usbank.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Capital One",
+      "surface": "homepage",
+      "host": "www.capitalone.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Capital One",
+      "surface": "login",
+      "host": "verified.capitalone.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "PNC",
+      "surface": "homepage",
+      "host": "www.pnc.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "HSBC",
+      "surface": "homepage",
+      "host": "www.hsbc.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "HSBC UK",
+      "surface": "homepage",
+      "host": "www.hsbc.co.uk"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Barclays",
+      "surface": "homepage",
+      "host": "www.barclays.co.uk"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "BNP Paribas",
+      "surface": "homepage",
+      "host": "group.bnpparibas"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Deutsche Bank",
+      "surface": "homepage",
+      "host": "www.db.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "UBS",
+      "surface": "homepage",
+      "host": "www.ubs.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Santander",
+      "surface": "homepage",
+      "host": "www.santander.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "MUFG",
+      "surface": "homepage",
+      "host": "www.mufg.jp"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "ICBC",
+      "surface": "homepage",
+      "host": "www.icbc.com.cn"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Visa",
+      "surface": "homepage",
+      "host": "www.visa.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Mastercard",
+      "surface": "homepage",
+      "host": "www.mastercard.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "American Express",
+      "surface": "homepage",
+      "host": "www.americanexpress.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "PayPal",
+      "surface": "homepage",
+      "host": "www.paypal.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "PayPal",
+      "surface": "api",
+      "host": "api-m.paypal.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Stripe",
+      "surface": "homepage",
+      "host": "stripe.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Stripe",
+      "surface": "api",
+      "host": "api.stripe.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Stripe",
+      "surface": "login",
+      "host": "dashboard.stripe.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Block (Cash App)",
+      "surface": "homepage",
+      "host": "cash.app"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "SWIFT",
+      "surface": "homepage",
+      "host": "www.swift.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "FRB Services (Fedwire)",
+      "surface": "homepage",
+      "host": "www.frbservices.org"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Fidelity",
+      "surface": "homepage",
+      "host": "www.fidelity.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Fidelity",
+      "surface": "login",
+      "host": "digital.fidelity.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Charles Schwab",
+      "surface": "homepage",
+      "host": "www.schwab.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Charles Schwab",
+      "surface": "login",
+      "host": "client.schwab.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Vanguard",
+      "surface": "homepage",
+      "host": "investor.vanguard.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Robinhood",
+      "surface": "homepage",
+      "host": "robinhood.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Robinhood",
+      "surface": "api",
+      "host": "api.robinhood.com"
+    },
+    {
+      "category": "Banks & payments",
+      "name": "Interactive Brokers",
+      "surface": "homepage",
+      "host": "www.interactivebrokers.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Coinbase",
+      "surface": "homepage",
+      "host": "www.coinbase.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Coinbase",
+      "surface": "login",
+      "host": "login.coinbase.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Coinbase",
+      "surface": "api",
+      "host": "api.coinbase.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Binance",
+      "surface": "homepage",
+      "host": "www.binance.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Binance",
+      "surface": "api",
+      "host": "api.binance.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Kraken",
+      "surface": "homepage",
+      "host": "www.kraken.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Kraken",
+      "surface": "api",
+      "host": "api.kraken.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Gemini",
+      "surface": "homepage",
+      "host": "www.gemini.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "OKX",
+      "surface": "homepage",
+      "host": "www.okx.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "surface": "homepage",
+      "host": "www.bybit.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Crypto.com",
+      "surface": "homepage",
+      "host": "crypto.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitstamp",
+      "surface": "homepage",
+      "host": "www.bitstamp.net"
+    },
+    {
+      "category": "Crypto",
+      "name": "MetaMask",
+      "surface": "homepage",
+      "host": "metamask.io"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ledger",
+      "surface": "homepage",
+      "host": "www.ledger.com"
+    },
+    {
+      "category": "Crypto",
+      "name": "Trezor",
+      "surface": "homepage",
+      "host": "trezor.io"
+    },
+    {
+      "category": "Crypto",
+      "name": "Uniswap",
+      "surface": "app",
+      "host": "app.uniswap.org"
+    },
+    {
+      "category": "Crypto",
+      "name": "Phantom",
+      "surface": "homepage",
+      "host": "phantom.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "SEALSQ",
+      "surface": "homepage",
+      "host": "www.sealsq.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "WISeKey",
+      "surface": "homepage",
+      "host": "www.wisekey.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Arqit",
+      "surface": "homepage",
+      "host": "arqit.uk"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "BTQ Technologies",
+      "surface": "homepage",
+      "host": "www.btq.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Quantum eMotion",
+      "surface": "homepage",
+      "host": "www.quantumemotion.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "IonQ",
+      "surface": "homepage",
+      "host": "ionq.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Rigetti",
+      "surface": "homepage",
+      "host": "www.rigetti.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "D-Wave",
+      "surface": "homepage",
+      "host": "www.dwavequantum.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Quantum Computing Inc",
+      "surface": "homepage",
+      "host": "quantumcomputinginc.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "PQShield",
+      "surface": "homepage",
+      "host": "pqshield.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "SandboxAQ",
+      "surface": "homepage",
+      "host": "www.sandboxaq.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Quantinuum",
+      "surface": "homepage",
+      "host": "www.quantinuum.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "QuSecure",
+      "surface": "homepage",
+      "host": "www.qusecure.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Post-Quantum",
+      "surface": "homepage",
+      "host": "www.post-quantum.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Qrypt",
+      "surface": "homepage",
+      "host": "www.qrypt.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "QuintessenceLabs",
+      "surface": "homepage",
+      "host": "www.quintessencelabs.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Palo Alto Networks",
+      "surface": "homepage",
+      "host": "www.paloaltonetworks.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "CrowdStrike",
+      "surface": "homepage",
+      "host": "www.crowdstrike.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "CrowdStrike",
+      "surface": "login",
+      "host": "falcon.crowdstrike.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Zscaler",
+      "surface": "homepage",
+      "host": "www.zscaler.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Okta",
+      "surface": "homepage",
+      "host": "www.okta.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Okta",
+      "surface": "login",
+      "host": "login.okta.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Fortinet",
+      "surface": "homepage",
+      "host": "www.fortinet.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Check Point",
+      "surface": "homepage",
+      "host": "www.checkpoint.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Cisco",
+      "surface": "homepage",
+      "host": "www.cisco.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "IBM",
+      "surface": "homepage",
+      "host": "www.ibm.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Thales",
+      "surface": "homepage",
+      "host": "www.thalesgroup.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Entrust",
+      "surface": "homepage",
+      "host": "www.entrust.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "Keyfactor",
+      "surface": "homepage",
+      "host": "www.keyfactor.com"
+    },
+    {
+      "category": "PQ / quantum & security vendors",
+      "name": "SentinelOne",
+      "surface": "homepage",
+      "host": "www.sentinelone.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "1Password",
+      "surface": "homepage",
+      "host": "1password.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "1Password",
+      "surface": "login",
+      "host": "my.1password.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Bitwarden",
+      "surface": "homepage",
+      "host": "bitwarden.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Bitwarden",
+      "surface": "login",
+      "host": "vault.bitwarden.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "LastPass",
+      "surface": "homepage",
+      "host": "www.lastpass.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Dashlane",
+      "surface": "homepage",
+      "host": "www.dashlane.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Dashlane",
+      "surface": "login",
+      "host": "app.dashlane.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Keeper",
+      "surface": "homepage",
+      "host": "www.keepersecurity.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Signal",
+      "surface": "homepage",
+      "host": "signal.org"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Signal",
+      "surface": "api",
+      "host": "chat.signal.org"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "WhatsApp",
+      "surface": "homepage",
+      "host": "www.whatsapp.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "WhatsApp",
+      "surface": "app",
+      "host": "web.whatsapp.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Telegram",
+      "surface": "homepage",
+      "host": "telegram.org"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Telegram",
+      "surface": "app",
+      "host": "web.telegram.org"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Proton",
+      "surface": "homepage",
+      "host": "proton.me"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Proton",
+      "surface": "login",
+      "host": "account.proton.me"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Proton",
+      "surface": "app",
+      "host": "mail.proton.me"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Tuta",
+      "surface": "homepage",
+      "host": "tuta.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Tuta",
+      "surface": "app",
+      "host": "app.tuta.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "NordVPN",
+      "surface": "homepage",
+      "host": "nordvpn.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "ExpressVPN",
+      "surface": "homepage",
+      "host": "www.expressvpn.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Mullvad",
+      "surface": "homepage",
+      "host": "mullvad.net"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Let's Encrypt",
+      "surface": "homepage",
+      "host": "letsencrypt.org"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "Let's Encrypt",
+      "surface": "api",
+      "host": "acme-v02.api.letsencrypt.org"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "DigiCert",
+      "surface": "homepage",
+      "host": "www.digicert.com"
+    },
+    {
+      "category": "Privacy & security products",
+      "name": "DuckDuckGo",
+      "surface": "homepage",
+      "host": "duckduckgo.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "xAI",
+      "surface": "homepage",
+      "host": "x.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "xAI",
+      "surface": "api",
+      "host": "api.x.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "xAI",
+      "surface": "app",
+      "host": "grok.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Mistral",
+      "surface": "homepage",
+      "host": "mistral.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Mistral",
+      "surface": "api",
+      "host": "api.mistral.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Mistral",
+      "surface": "app",
+      "host": "chat.mistral.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Meta AI",
+      "surface": "app",
+      "host": "www.meta.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Hugging Face",
+      "surface": "homepage",
+      "host": "huggingface.co"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Perplexity",
+      "surface": "homepage",
+      "host": "www.perplexity.ai"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "DeepSeek",
+      "surface": "homepage",
+      "host": "www.deepseek.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "DeepSeek",
+      "surface": "api",
+      "host": "api.deepseek.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Cohere",
+      "surface": "homepage",
+      "host": "cohere.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "GitHub",
+      "surface": "homepage",
+      "host": "github.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "GitHub",
+      "surface": "api",
+      "host": "api.github.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "GitLab",
+      "surface": "homepage",
+      "host": "gitlab.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "npm",
+      "surface": "api",
+      "host": "registry.npmjs.org"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "PyPI",
+      "surface": "homepage",
+      "host": "pypi.org"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "PyPI",
+      "surface": "files",
+      "host": "files.pythonhosted.org"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Docker Hub",
+      "surface": "homepage",
+      "host": "hub.docker.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Docker Hub",
+      "surface": "api",
+      "host": "registry-1.docker.io"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Vercel",
+      "surface": "homepage",
+      "host": "vercel.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Supabase",
+      "surface": "homepage",
+      "host": "supabase.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Slack",
+      "surface": "homepage",
+      "host": "slack.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Slack",
+      "surface": "app",
+      "host": "app.slack.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Zoom",
+      "surface": "homepage",
+      "host": "zoom.us"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Atlassian",
+      "surface": "homepage",
+      "host": "www.atlassian.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Atlassian",
+      "surface": "login",
+      "host": "id.atlassian.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Salesforce",
+      "surface": "homepage",
+      "host": "www.salesforce.com"
+    },
+    {
+      "category": "AI labs & developer infra",
+      "name": "Salesforce",
+      "surface": "login",
+      "host": "login.salesforce.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Facebook",
+      "surface": "homepage",
+      "host": "www.facebook.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Instagram",
+      "surface": "homepage",
+      "host": "www.instagram.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "X",
+      "surface": "homepage",
+      "host": "x.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "X",
+      "surface": "api",
+      "host": "api.x.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "TikTok",
+      "surface": "homepage",
+      "host": "www.tiktok.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "YouTube",
+      "surface": "homepage",
+      "host": "www.youtube.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Netflix",
+      "surface": "homepage",
+      "host": "www.netflix.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Reddit",
+      "surface": "homepage",
+      "host": "www.reddit.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "LinkedIn",
+      "surface": "homepage",
+      "host": "www.linkedin.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Wikipedia",
+      "surface": "homepage",
+      "host": "www.wikipedia.org"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Tesla",
+      "surface": "homepage",
+      "host": "www.tesla.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "SpaceX",
+      "surface": "homepage",
+      "host": "www.spacex.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Starlink",
+      "surface": "homepage",
+      "host": "www.starlink.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "The New York Times",
+      "surface": "homepage",
+      "host": "www.nytimes.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Bloomberg",
+      "surface": "homepage",
+      "host": "www.bloomberg.com"
+    },
+    {
+      "category": "Consumer & media",
+      "name": "Wall Street Journal",
+      "surface": "homepage",
+      "host": "www.wsj.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "UnitedHealthcare",
+      "surface": "homepage",
+      "host": "www.uhc.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "UnitedHealthcare",
+      "surface": "login",
+      "host": "member.uhc.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Anthem",
+      "surface": "homepage",
+      "host": "www.anthem.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Aetna",
+      "surface": "homepage",
+      "host": "www.aetna.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Cigna",
+      "surface": "homepage",
+      "host": "www.cigna.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Cigna",
+      "surface": "login",
+      "host": "my.cigna.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Humana",
+      "surface": "homepage",
+      "host": "www.humana.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Kaiser Permanente",
+      "surface": "homepage",
+      "host": "healthy.kaiserpermanente.org"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "CVS Health",
+      "surface": "homepage",
+      "host": "www.cvs.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "AT&T",
+      "surface": "homepage",
+      "host": "www.att.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "AT&T",
+      "surface": "login",
+      "host": "signin.att.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Verizon",
+      "surface": "homepage",
+      "host": "www.verizon.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "T-Mobile",
+      "surface": "homepage",
+      "host": "www.t-mobile.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "T-Mobile",
+      "surface": "login",
+      "host": "account.t-mobile.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Comcast Xfinity",
+      "surface": "homepage",
+      "host": "www.xfinity.com"
+    },
+    {
+      "category": "Healthcare & telecom",
+      "name": "Comcast Xfinity",
+      "surface": "login",
+      "host": "login.xfinity.com"
+    }
+  ]
+}

@@ -1,0 +1,989 @@
+# OpenSSL second-tool verification for vantage index-local
+# Binary: /opt/homebrew/opt/openssl@4/bin/openssl
+# Version: OpenSSL 4.1.0 23 Oct 2026 (Library: OpenSSL 4.1.0 23 Oct 2026)
+# Started: 2026-12-03T17:00:21Z
+# Per host, pinned to the IP the Go scan used: two handshakes, 1 s apart, 5 s timeout each, 1 s between hosts:
+#   /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect IP:443 -servername HOST -groups X25519MLKEM768 -brief </dev/null
+#   /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect IP:443 -servername HOST -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+# The exact command line is repeated under each header ('$ ...'). Reason for selection follows the timestamp.
+
+=== www.morganstanley.com @ 23.192.167.209  [-groups X25519MLKEM768]  2026-12-03T17:00:21Z  (classical-only,_top-40_by_market_cap_rank_41)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.192.167.209:443 -servername www.morganstanley.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.morganstanley.com @ 23.192.167.209  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:23Z  (classical-only,_top-40_by_market_cap_rank_41)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.192.167.209:443 -servername www.morganstanley.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: C=US, ST=New York, O=Morgan Stanley, CN=www.morganstanley.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.netflix.com @ 207.45.72.1  [-groups X25519MLKEM768]  2026-12-03T17:00:24Z  (classical-only,_top-40_by_market_cap_rank_52)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 207.45.72.1:443 -servername www.netflix.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.netflix.com @ 207.45.72.1  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:25Z  (classical-only,_top-40_by_market_cap_rank_52)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 207.45.72.1:443 -servername www.netflix.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=Los Gatos, O=Netflix, CN=www.netflix.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.gilead.com @ 104.16.87.81  [-groups X25519MLKEM768]  2026-12-03T17:00:26Z  (classical-only,_top-40_by_market_cap_rank_55)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.16.87.81:443 -servername www.gilead.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.gilead.com @ 104.16.87.81  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:28Z  (classical-only,_top-40_by_market_cap_rank_55)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.16.87.81:443 -servername www.gilead.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-CHACHA20-POLY1305
+Peer certificate: C=US, ST=California, O=Gilead Sciences Inc., CN=gilead.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.up.com @ 69.58.254.143  [-groups X25519MLKEM768]  2026-12-03T17:00:29Z  (classical-only,_top-40_by_market_cap_rank_69)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 69.58.254.143:443 -servername www.up.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.up.com @ 69.58.254.143  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:30Z  (classical-only,_top-40_by_market_cap_rank_69)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 69.58.254.143:443 -servername www.up.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Nebraska, L=Omaha, O=Union Pacific Railroad Company, CN=www.up.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.danaher.com @ 3.33.249.87  [-groups X25519MLKEM768]  2026-12-03T17:00:31Z  (classical-only,_top-40_by_market_cap_rank_75)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 3.33.249.87:443 -servername www.danaher.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.danaher.com @ 3.33.249.87  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:32Z  (classical-only,_top-40_by_market_cap_rank_75)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 3.33.249.87:443 -servername www.danaher.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=District of Columbia, L=Washington, O=Danaher Corporation, CN=www.danaher.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.fortinet.com @ 54.151.118.105  [-groups X25519MLKEM768]  2026-12-03T17:00:34Z  (classical-only,_top-40_by_market_cap_rank_101)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 54.151.118.105:443 -servername www.fortinet.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.fortinet.com @ 54.151.118.105  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:35Z  (classical-only,_top-40_by_market_cap_rank_101)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 54.151.118.105:443 -servername www.fortinet.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=Sunnyvale, O=Fortinet, Inc., CN=*.fortinet.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.pddholdings.com @ 34.150.226.172  [-groups X25519MLKEM768]  2026-12-03T17:00:36Z  (classical-only,_top-40_by_market_cap_rank_106)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 34.150.226.172:443 -servername www.pddholdings.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.pddholdings.com @ 34.150.226.172  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:37Z  (classical-only,_top-40_by_market_cap_rank_106)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 34.150.226.172:443 -servername www.pddholdings.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=pddholdings.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.cvshealth.com @ 23.5.0.144  [-groups X25519MLKEM768]  2026-12-03T17:00:39Z  (classical-only,_top-40_by_market_cap_rank_116)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.5.0.144:443 -servername www.cvshealth.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.cvshealth.com @ 23.5.0.144  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:40Z  (classical-only,_top-40_by_market_cap_rank_116)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.5.0.144:443 -servername www.cvshealth.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: C=US, ST=Rhode Island, L=Woonsocket, O=CVS Pharmacy Inc, CN=cvshealth.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.gd.com @ 15.197.167.90  [-groups X25519MLKEM768]  2026-12-03T17:00:41Z  (classical-only,_top-40_by_market_cap_rank_124)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 15.197.167.90:443 -servername www.gd.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.gd.com @ 15.197.167.90  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:42Z  (classical-only,_top-40_by_market_cap_rank_124)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 15.197.167.90:443 -servername www.gd.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=www.gd.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.cadence.com @ 104.16.123.199  [-groups X25519MLKEM768]  2026-12-03T17:00:43Z  (classical-only,_top-40_by_market_cap_rank_155)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.16.123.199:443 -servername www.cadence.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.cadence.com @ 104.16.123.199  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:45Z  (classical-only,_top-40_by_market_cap_rank_155)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.16.123.199:443 -servername www.cadence.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-ECDSA-AES128-GCM-SHA256
+Peer certificate: CN=cadence.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.americantower.com @ 104.18.12.111  [-groups X25519MLKEM768]  2026-12-03T17:00:46Z  (classical-only,_top-40_by_market_cap_rank_157)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.12.111:443 -servername www.americantower.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.americantower.com @ 104.18.12.111  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:47Z  (classical-only,_top-40_by_market_cap_rank_157)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.12.111:443 -servername www.americantower.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-CHACHA20-POLY1305
+Peer certificate: C=US, ST=Massachusetts, L=Boston, O=American Tower Corporation, CN=www.americantower.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.itw.com @ 74.214.27.226  [-groups X25519MLKEM768]  2026-12-03T17:00:48Z  (classical-only,_top-40_by_market_cap_rank_166)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 74.214.27.226:443 -servername www.itw.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.itw.com @ 74.214.27.226  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:49Z  (classical-only,_top-40_by_market_cap_rank_166)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 74.214.27.226:443 -servername www.itw.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: CN=www.itw.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.fcx.com @ 34.215.158.227  [-groups X25519MLKEM768]  2026-12-03T17:00:51Z  (classical-only,_top-40_by_market_cap_rank_170)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 34.215.158.227:443 -servername www.fcx.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.fcx.com @ 34.215.158.227  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:52Z  (classical-only,_top-40_by_market_cap_rank_170)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 34.215.158.227:443 -servername www.fcx.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Arizona, O=Freeport-McMoRan Inc., CN=fcx-prod.fmi.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.mercadolibre.com @ 15.197.170.90  [-groups X25519MLKEM768]  2026-12-03T17:00:53Z  (classical-only,_top-40_by_market_cap_rank_174)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 15.197.170.90:443 -servername www.mercadolibre.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.mercadolibre.com @ 15.197.170.90  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:54Z  (classical-only,_top-40_by_market_cap_rank_174)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 15.197.170.90:443 -servername www.mercadolibre.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=*.mercadolibre.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.kindermorgan.com @ 98.159.9.150  [-groups X25519MLKEM768]  2026-12-03T17:00:56Z  (classical-only,_top-40_by_market_cap_rank_178)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 98.159.9.150:443 -servername www.kindermorgan.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.kindermorgan.com @ 98.159.9.150  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:00:57Z  (classical-only,_top-40_by_market_cap_rank_178)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 98.159.9.150:443 -servername www.kindermorgan.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Texas, O=Kinder Morgan, CN=kindermorgan.com
+Hash used: SHA512
+Signature type: rsa_pss_rsae_sha512
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.slb.com @ 20.23.79.56  [-groups X25519MLKEM768]  2026-12-03T17:00:59Z  (classical-only,_top-40_by_market_cap_rank_183)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 20.23.79.56:443 -servername www.slb.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.slb.com @ 20.23.79.56  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:00Z  (classical-only,_top-40_by_market_cap_rank_183)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 20.23.79.56:443 -servername www.slb.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Texas, L=Sugar Land, O=Schlumberger Technology Corporation, CN=slb.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.aep.com @ 167.239.226.37  [-groups X25519MLKEM768]  2026-12-03T17:01:02Z  (classical-only,_top-40_by_market_cap_rank_186)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 167.239.226.37:443 -servername www.aep.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.aep.com @ 167.239.226.37  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:03Z  (classical-only,_top-40_by_market_cap_rank_186)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 167.239.226.37:443 -servername www.aep.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=Ohio, O=American Electric Power Service Corporation, CN=www.aep.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.thecignagroup.com @ 170.48.10.70  [-groups X25519MLKEM768]  2026-12-03T17:01:05Z  (classical-only,_top-40_by_market_cap_rank_190)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 170.48.10.70:443 -servername www.thecignagroup.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.thecignagroup.com @ 170.48.10.70  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:06Z  (classical-only,_top-40_by_market_cap_rank_190)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 170.48.10.70:443 -servername www.thecignagroup.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_CHACHA20_POLY1305_SHA256
+Peer certificate: C=US, ST=Connecticut, O=The Cigna Group, CN=thecignagroup.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.cencora.com @ 52.177.160.136  [-groups X25519MLKEM768]  2026-12-03T17:01:07Z  (classical-only,_top-40_by_market_cap_rank_195)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 52.177.160.136:443 -servername www.cencora.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.cencora.com @ 52.177.160.136  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:08Z  (classical-only,_top-40_by_market_cap_rank_195)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 52.177.160.136:443 -servername www.cencora.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=Pennsylvania, O=Cencora, Inc., CN=cencora.com
+Hash used: SHA512
+Signature type: rsa_pkcs1_sha512
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.digitalrealty.com @ 137.117.50.36  [-groups X25519MLKEM768]  2026-12-03T17:01:10Z  (classical-only,_top-40_by_market_cap_rank_200)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 137.117.50.36:443 -servername www.digitalrealty.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.digitalrealty.com @ 137.117.50.36  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:11Z  (classical-only,_top-40_by_market_cap_rank_200)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 137.117.50.36:443 -servername www.digitalrealty.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.digitalrealty.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.paccar.com @ 166.117.164.27  [-groups X25519MLKEM768]  2026-12-03T17:01:12Z  (classical-only,_top-40_by_market_cap_rank_216)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 166.117.164.27:443 -servername www.paccar.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000126:SSL routines::unexpected eof while reading:ssl/record/rec_layer_s3.c:702:
+(exit 1)
+--- www.paccar.com @ 166.117.164.27  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:14Z  (classical-only,_top-40_by_market_cap_rank_216)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 166.117.164.27:443 -servername www.paccar.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=Washington, O=PACCAR Inc, CN=www.paccar.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.nucor.com @ 57.152.97.51  [-groups X25519MLKEM768]  2026-12-03T17:01:15Z  (classical-only,_top-40_by_market_cap_rank_217)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 57.152.97.51:443 -servername www.nucor.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.nucor.com @ 57.152.97.51  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:16Z  (classical-only,_top-40_by_market_cap_rank_217)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 57.152.97.51:443 -servername www.nucor.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: C=US, ST=North Carolina, L=Charlotte, O=Nucor Corporation, CN=*.nucor.com
+Hash used: SHA512
+Signature type: rsa_pkcs1_sha512
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.xcelenergy.com @ 199.232.197.132  [-groups X25519MLKEM768]  2026-12-03T17:01:18Z  (classical-only,_top-40_by_market_cap_rank_233)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 199.232.197.132:443 -servername www.xcelenergy.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.xcelenergy.com @ 199.232.197.132  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:19Z  (classical-only,_top-40_by_market_cap_rank_233)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 199.232.197.132:443 -servername www.xcelenergy.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: CN=www.xcelenergy.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.l3harris.com @ 151.101.2.133  [-groups X25519MLKEM768]  2026-12-03T17:01:20Z  (classical-only,_top-40_by_market_cap_rank_242)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 151.101.2.133:443 -servername www.l3harris.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.l3harris.com @ 151.101.2.133  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:21Z  (classical-only,_top-40_by_market_cap_rank_242)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 151.101.2.133:443 -servername www.l3harris.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-CHACHA20-POLY1305
+Peer certificate: CN=www.l3harris.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.vistracorp.com @ 104.196.149.245  [-groups X25519MLKEM768]  2026-12-03T17:01:22Z  (classical-only,_top-40_by_market_cap_rank_258)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.196.149.245:443 -servername www.vistracorp.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.vistracorp.com @ 104.196.149.245  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:24Z  (classical-only,_top-40_by_market_cap_rank_258)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.196.149.245:443 -servername www.vistracorp.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=*.vistracorp.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.biogen.com @ 100.62.0.6  [-groups X25519MLKEM768]  2026-12-03T17:01:25Z  (classical-only,_top-40_by_market_cap_rank_266)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 100.62.0.6:443 -servername www.biogen.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.biogen.com @ 100.62.0.6  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:26Z  (classical-only,_top-40_by_market_cap_rank_266)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 100.62.0.6:443 -servername www.biogen.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: CN=www.biogen.de
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.coned.com @ 158.57.195.119  [-groups X25519MLKEM768]  2026-12-03T17:01:28Z  (classical-only,_top-40_by_market_cap_rank_268)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 158.57.195.119:443 -servername www.coned.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.coned.com @ 158.57.195.119  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:29Z  (classical-only,_top-40_by_market_cap_rank_268)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 158.57.195.119:443 -servername www.coned.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=New York, businessCategory=Private Organization, serialNumber=28021, C=US, ST=New York, L=New York, O=Consolidated Edison Company of New York, Inc, CN=prod10.coned.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.iqvia.com @ 162.44.36.51  [-groups X25519MLKEM768]  2026-12-03T17:01:31Z  (classical-only,_top-40_by_market_cap_rank_270)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 162.44.36.51:443 -servername www.iqvia.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.iqvia.com @ 162.44.36.51  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:32Z  (classical-only,_top-40_by_market_cap_rank_270)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 162.44.36.51:443 -servername www.iqvia.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: C=US, ST=North Carolina, O=IQVIA Holdings Inc, CN=*.iqvia.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.ameriprise.com @ 104.18.12.244  [-groups X25519MLKEM768]  2026-12-03T17:01:33Z  (classical-only,_top-40_by_market_cap_rank_272)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.12.244:443 -servername www.ameriprise.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.ameriprise.com @ 104.18.12.244  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:34Z  (classical-only,_top-40_by_market_cap_rank_272)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.12.244:443 -servername www.ameriprise.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=Minnesota, L=Minneapolis, O=Ameriprise Financial Inc, CN=digitalcdn.ameriprise.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.paychex.com @ 104.18.20.140  [-groups X25519MLKEM768]  2026-12-03T17:01:36Z  (classical-only,_top-40_by_market_cap_rank_279)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.20.140:443 -servername www.paychex.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.paychex.com @ 104.18.20.140  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:37Z  (classical-only,_top-40_by_market_cap_rank_279)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.20.140:443 -servername www.paychex.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-CHACHA20-POLY1305
+Peer certificate: C=US, ST=New York, O=Paychex, Inc., CN=www.paychex.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.prudential.com @ 45.223.160.105  [-groups X25519MLKEM768]  2026-12-03T17:01:38Z  (classical-only,_top-40_by_market_cap_rank_280)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 45.223.160.105:443 -servername www.prudential.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.prudential.com @ 45.223.160.105  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:39Z  (classical-only,_top-40_by_market_cap_rank_280)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 45.223.160.105:443 -servername www.prudential.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=New Jersey, L=Newark, O=Prudential Financial, Inc., CN=*.prudential.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.drhorton.com @ 104.18.24.205  [-groups X25519MLKEM768]  2026-12-03T17:01:40Z  (classical-only,_top-40_by_market_cap_rank_288)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.24.205:443 -servername www.drhorton.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.drhorton.com @ 104.18.24.205  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:41Z  (classical-only,_top-40_by_market_cap_rank_288)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 104.18.24.205:443 -servername www.drhorton.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-ECDSA-AES128-GCM-SHA256
+Peer certificate: CN=www.drhorton.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.wecenergygroup.com @ 156.76.194.76  [-groups X25519MLKEM768]  2026-12-03T17:01:43Z  (classical-only,_top-40_by_market_cap_rank_289)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 156.76.194.76:443 -servername www.wecenergygroup.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.wecenergygroup.com @ 156.76.194.76  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:44Z  (classical-only,_top-40_by_market_cap_rank_289)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 156.76.194.76:443 -servername www.wecenergygroup.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=Wisconsin, L=MILWAUKEE, O=WEC ENERGY GROUP INC., CN=wecenergygroup.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.pseg.com @ 52.149.189.108  [-groups X25519MLKEM768]  2026-12-03T17:01:45Z  (classical-only,_top-40_by_market_cap_rank_293)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 52.149.189.108:443 -servername www.pseg.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.pseg.com @ 52.149.189.108  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:46Z  (classical-only,_top-40_by_market_cap_rank_293)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 52.149.189.108:443 -servername www.pseg.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+depth=0 jurisdictionC=US, jurisdictionST=New Jersey, businessCategory=Private Organization, serialNumber=0100267099, C=US, ST=New Jersey, L=Newark, O=Public Service Enterprise Group Incorporated, CN=pseg.com
+verify error:num=20:unable to get local issuer certificate
+depth=0 jurisdictionC=US, jurisdictionST=New Jersey, businessCategory=Private Organization, serialNumber=0100267099, C=US, ST=New Jersey, L=Newark, O=Public Service Enterprise Group Incorporated, CN=pseg.com
+verify error:num=21:unable to verify the first certificate
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=New Jersey, businessCategory=Private Organization, serialNumber=0100267099, C=US, ST=New Jersey, L=Newark, O=Public Service Enterprise Group Incorporated, CN=pseg.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification error: unable to verify the first certificate
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.mt.com @ 157.185.156.194  [-groups X25519MLKEM768]  2026-12-03T17:01:48Z  (classical-only,_top-40_by_market_cap_rank_306)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 157.185.156.194:443 -servername www.mt.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.mt.com @ 157.185.156.194  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:49Z  (classical-only,_top-40_by_market_cap_rank_306)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 157.185.156.194:443 -servername www.mt.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=CH, ST=Zürich, O=Mettler-Toledo GmbH, CN=*.mt.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.illumina.com @ 54.202.69.105  [-groups X25519MLKEM768]  2026-12-03T17:01:50Z  (classical-only,_top-40_by_market_cap_rank_308)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 54.202.69.105:443 -servername www.illumina.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.illumina.com @ 54.202.69.105  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:51Z  (classical-only,_top-40_by_market_cap_rank_308)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 54.202.69.105:443 -servername www.illumina.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: CN=www.illumina.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.steeldynamics.com @ 64.141.148.167  [-groups X25519MLKEM768]  2026-12-03T17:01:53Z  (classical-only,_top-40_by_market_cap_rank_317)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 64.141.148.167:443 -servername www.steeldynamics.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.steeldynamics.com @ 64.141.148.167  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:54Z  (classical-only,_top-40_by_market_cap_rank_317)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 64.141.148.167:443 -servername www.steeldynamics.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Indiana, O=Steel Dynamics, CN=*.steeldynamics.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.otis.com @ 34.8.129.241  [-groups X25519MLKEM768]  2026-12-03T17:01:55Z  (classical-only,_top-40_by_market_cap_rank_332)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 34.8.129.241:443 -servername www.otis.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.otis.com @ 34.8.129.241  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:56Z  (classical-only,_top-40_by_market_cap_rank_332)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 34.8.129.241:443 -servername www.otis.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.otis.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.expediagroup.com @ 100.20.196.249  [-groups X25519MLKEM768]  2026-12-03T17:01:58Z  (classical-only,_top-40_by_market_cap_rank_335)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 100.20.196.249:443 -servername www.expediagroup.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.expediagroup.com @ 100.20.196.249  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:01:59Z  (classical-only,_top-40_by_market_cap_rank_335)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 100.20.196.249:443 -servername www.expediagroup.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=Washington, L=Seattle, O=Expedia Group Inc, CN=expediagroup.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.questdiagnostics.com @ 52.232.227.90  [-groups X25519MLKEM768]  2026-12-03T17:02:00Z  (classical-only,_top-40_by_market_cap_rank_336)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 52.232.227.90:443 -servername www.questdiagnostics.com -groups X25519MLKEM768 -brief </dev/null
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.questdiagnostics.com @ 52.232.227.90  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:01Z  (classical-only,_top-40_by_market_cap_rank_336)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 52.232.227.90:443 -servername www.questdiagnostics.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=New Jersey, L=Secaucus, O=Quest Diagnostics Incorporated, CN=questdiagnostics.com
+Hash used: SHA512
+Signature type: rsa_pkcs1_sha512
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== corporate.charter.com @ 15.197.64.72  [-groups X25519MLKEM768]  2026-12-03T17:02:03Z  (classical-only_via_TCP_reset,_rank_361)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 15.197.64.72:443 -servername corporate.charter.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- corporate.charter.com @ 15.197.64.72  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:04Z  (classical-only_via_TCP_reset,_rank_361)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 15.197.64.72:443 -servername corporate.charter.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=Missouri, L=St. Louis, O=Charter Communications Operating, LLC, CN=communityimpact.spectrum.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.skyworksinc.com @ 54.241.154.47  [-groups X25519MLKEM768]  2026-12-03T17:02:05Z  (classical-only_via_TCP_reset,_rank_422)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 54.241.154.47:443 -servername www.skyworksinc.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.skyworksinc.com @ 54.241.154.47  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:06Z  (classical-only_via_TCP_reset,_rank_422)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 54.241.154.47:443 -servername www.skyworksinc.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=California, L=Irvine, O=Skyworks Solutions, Inc., CN=*.skyworksinc.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.tylertech.com @ 184.194.40.189  [-groups X25519MLKEM768]  2026-12-03T17:02:07Z  (classical-only_via_TCP_reset,_rank_451)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 184.194.40.189:443 -servername www.tylertech.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.tylertech.com @ 184.194.40.189  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:09Z  (classical-only_via_TCP_reset,_rank_451)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 184.194.40.189:443 -servername www.tylertech.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: CN=*.tylertech.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.factset.com @ 164.55.241.16  [-groups X25519MLKEM768]  2026-12-03T17:02:10Z  (classical-only_via_TCP_reset,_rank_491)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 164.55.241.16:443 -servername www.factset.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.factset.com @ 164.55.241.16  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:12Z  (classical-only_via_TCP_reset,_rank_491)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 164.55.241.16:443 -servername www.factset.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=Connecticut, L=Norwalk, O=FactSet Research Systems Inc., CN=*.factset.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE
+(exit 0)
+=== www.deckers.com @ 35.162.179.63  [-groups X25519MLKEM768]  2026-12-03T17:02:13Z  (classical-only_via_TCP_reset,_rank_497)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 35.162.179.63:443 -servername www.deckers.com -groups X25519MLKEM768 -brief </dev/null
+[output of this run removed before publication]
+--- www.deckers.com @ 35.162.179.63  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:14Z  (classical-only_via_TCP_reset,_rank_497)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 35.162.179.63:443 -servername www.deckers.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=California, L=Goleta, O=Deckers Outdoor Corporation, CN=deckers.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.camdenliving.com @ 35.170.14.116  [-groups X25519MLKEM768]  2026-12-03T17:02:16Z  (classical-only_via_TCP_reset,_rank_502)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 35.170.14.116:443 -servername www.camdenliving.com -groups X25519MLKEM768 -brief </dev/null
+(exit 0)
+--- www.camdenliving.com @ 35.170.14.116  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:17Z  (classical-only_via_TCP_reset,_rank_502)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 35.170.14.116:443 -servername www.camdenliving.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=US, ST=Texas, L=Houston, O=Camden Development, Inc., CN=camdenliving.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+(exit 0)
+=== www.apple.com @ 23.45.136.241  [-groups X25519MLKEM768]  2026-12-03T17:02:18Z  (pass,_rank_1,_edge_Akamai)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.45.136.241:443 -servername www.apple.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: businessCategory=Private Organization, jurisdictionC=US, jurisdictionST=California, serialNumber=C0806592, C=US, ST=California, L=Cupertino, O=Apple Inc., CN=www.apple.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.apple.com @ 23.45.136.241  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:19Z  (pass,_rank_1,_edge_Akamai)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.45.136.241:443 -servername www.apple.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: businessCategory=Private Organization, jurisdictionC=US, jurisdictionST=California, serialNumber=C0806592, C=US, ST=California, L=Cupertino, O=Apple Inc., CN=www.apple.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.nvidia.com @ 23.62.46.137  [-groups X25519MLKEM768]  2026-12-03T17:02:21Z  (pass,_rank_2,_edge_Akamai)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.62.46.137:443 -servername www.nvidia.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=Santa Clara, O=NVIDIA Corporation, CN=it.nvidia.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.nvidia.com @ 23.62.46.137  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:22Z  (pass,_rank_2,_edge_Akamai)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 23.62.46.137:443 -servername www.nvidia.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=Santa Clara, O=NVIDIA Corporation, CN=it.nvidia.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.abc.xyz @ 162.159.130.11  [-groups X25519MLKEM768]  2026-12-03T17:02:23Z  (pass,_rank_3,_edge_Cloudflare)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 162.159.130.11:443 -servername www.abc.xyz -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.abc.xyz
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.abc.xyz @ 162.159.130.11  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:24Z  (pass,_rank_3,_edge_Cloudflare)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 162.159.130.11:443 -servername www.abc.xyz -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.abc.xyz
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.amazon.com @ 13.249.70.173  [-groups X25519MLKEM768]  2026-12-03T17:02:25Z  (pass,_rank_5,_edge_CloudFront)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 13.249.70.173:443 -servername www.amazon.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=www.amazon.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.amazon.com @ 13.249.70.173  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:26Z  (pass,_rank_5,_edge_CloudFront)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 13.249.70.173:443 -servername www.amazon.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=www.amazon.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.meta.com @ 57.144.220.141  [-groups X25519MLKEM768]  2026-12-03T17:02:27Z  (pass,_rank_9,_edge_unknown)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 57.144.220.141:443 -servername www.meta.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_CHACHA20_POLY1305_SHA256
+Peer certificate: C=US, ST=California, L=Menlo Park, O=Meta Platforms, Inc., CN=*.www.meta.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.meta.com @ 57.144.220.141  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:29Z  (pass,_rank_9,_edge_unknown)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 57.144.220.141:443 -servername www.meta.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_CHACHA20_POLY1305_SHA256
+Peer certificate: C=US, ST=California, L=Menlo Park, O=Meta Platforms, Inc., CN=*.www.meta.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.berkshirehathaway.com @ 192.124.249.118  [-groups X25519MLKEM768]  2026-12-03T17:02:30Z  (pass,_rank_11,_edge_Sucuri)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 192.124.249.118:443 -servername www.berkshirehathaway.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=berkshirehathaway.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.berkshirehathaway.com @ 192.124.249.118  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:31Z  (pass,_rank_11,_edge_Sucuri)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 192.124.249.118:443 -servername www.berkshirehathaway.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=berkshirehathaway.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.micron.com @ 150.171.109.153  [-groups X25519MLKEM768]  2026-12-03T17:02:32Z  (pass,_rank_13,_edge_Azure)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 150.171.109.153:443 -servername www.micron.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.micron.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.micron.com @ 150.171.109.153  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:33Z  (pass,_rank_13,_edge_Azure)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 150.171.109.153:443 -servername www.micron.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.micron.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.asml.com @ 64.239.109.1  [-groups X25519MLKEM768]  2026-12-03T17:02:34Z  (pass,_rank_20,_edge_Vercel)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 64.239.109.1:443 -servername www.asml.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=NL, L=Veldhoven, O=ASML Netherlands BV, CN=asml.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.asml.com @ 64.239.109.1  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:35Z  (pass,_rank_20,_edge_Vercel)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 64.239.109.1:443 -servername www.asml.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=NL, L=Veldhoven, O=ASML Netherlands BV, CN=asml.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.costco.com @ 151.101.195.52  [-groups X25519MLKEM768]  2026-12-03T17:02:37Z  (pass,_rank_22,_edge_Fastly)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 151.101.195.52:443 -servername www.costco.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=www.costco.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.costco.com @ 151.101.195.52  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:38Z  (pass,_rank_22,_edge_Fastly)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 151.101.195.52:443 -servername www.costco.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=www.costco.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+=== www.coca-colacompany.com @ 8.232.188.110  [-groups X25519MLKEM768]  2026-12-03T17:02:39Z  (pass,_rank_26,_edge_Google)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 8.232.188.110:443 -servername www.coca-colacompany.com -groups X25519MLKEM768 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.coca-colacompany.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+--- www.coca-colacompany.com @ 8.232.188.110  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T17:02:40Z  (pass,_rank_26,_edge_Google)
+$ /opt/homebrew/opt/openssl@4/bin/openssl s_client -connect 8.232.188.110:443 -servername www.coca-colacompany.com -groups X25519MLKEM768:X25519:P-256 -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.coca-colacompany.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+(exit 0)
+# Finished: 2026-12-03T17:02:41Z

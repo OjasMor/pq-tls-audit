@@ -1,0 +1,462 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1614" viewBox="0 0 1200 1614" role="img" aria-labelledby="t d">
+<title id="t">Post-quantum key exchange on S&amp;P 500 and Nasdaq-100 homepages</title>
+<desc id="d">452 of 514 S&amp;P 500 and Nasdaq-100 homepage hosts negotiated X25519MLKEM768; 62 did not: 35 classical only on TLS 1.3 and 27 TLS 1.2 only. By sector: Consumer Staples 32 of 33; Information Technology 78 of 83; Financials 71 of 76; Communication Services 17 of 19; Industrials 77 of 87; Real Estate 26 of 30; Consumer Discretionary 42 of 49; Health Care 51 of 61; Energy 17 of 21; Materials 18 of 24; Utilities 23 of 31. Did not negotiate it, largest company first (57 shown, 5 doubtful rows left out): MS www.morganstanley.com, NFLX www.netflix.com, GILD www.gilead.com, UNP www.up.com, DHR www.danaher.com (no TLS alert), FTNT www.fortinet.com, CVS www.cvshealth.com, GD www.gd.com, CDNS www.cadence.com, AMT www.americantower.com, ITW www.itw.com, FCX www.fcx.com, KMI www.kindermorgan.com, SLB www.slb.com, AEP www.aep.com, CI www.thecignagroup.com, COR www.cencora.com, DLR www.digitalrealty.com, PCAR www.paccar.com (no TLS alert), NUE www.nucor.com, LHX www.l3harris.com, VST www.vistracorp.com, BIIB www.biogen.com, ED www.coned.com, IQV www.iqvia.com, AMP www.ameriprise.com, PAYX www.paychex.com, PRU www.prudential.com, DHI www.drhorton.com, WEC www.wecenergygroup.com, PEG www.pseg.com, MTD www.mt.com, ILMN www.illumina.com, OTIS www.otis.com, EXPE www.expediagroup.com (no TLS alert), DGX www.questdiagnostics.com, ATO www.atmosenergy.com (Go only), PPL www.pplweb.com (Go only), WSM www.williams-sonomainc.com (Go only), JBHT www.jbhunt.com (Go only), SW www.smurfitwestrock.com (Go only), SWKS www.skyworksinc.com (no TLS alert), TPL www.texaspacific.com (Go only), CF www.cfindustries.com (Go only), TYL www.tylertech.com, APA www.apacorp.com (Go only), EG www.everestglobal.com (Go only), TXT www.textron.com (Go only), AVY www.averydennison.com (Go only), TRMB www.trimble.com (Go only), FDS www.factset.com (no TLS alert), DECK www.deckers.com, HRL www.hormelfoods.com (Go only), CPT www.camdenliving.com, FRT www.federalrealty.com (Go only), NCLH www.nclhltd.com (Go only), AOS www.aosmith.com (Go only).</desc>
+<rect x="0.5" y="0.5" width="1199" height="1613" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<text x="60.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" text-anchor="start">Do S&amp;P 500 and Nasdaq-100 homepages negotiate post-quantum TLS?</text>
+<text x="60.0" y="104.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#59636e" text-anchor="start">X25519MLKEM768 on the homepage host, port 443  ·  scan 2026-12-03 UTC  ·  github.com/OjasMor/pq-tls-audit</text>
+<text x="60.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#116329" text-anchor="start">452</text>
+<text x="179.1" y="188.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#59636e" text-anchor="start">/ 514</text>
+<text x="286.8" y="160.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start">homepage hosts negotiated X25519MLKEM768</text>
+<text x="286.8" y="188.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#59636e" text-anchor="start">62 did not  ·  381 of the 452 that did sit behind a CDN</text>
+<clipPath id="ibar"><rect x="60.0" y="218.0" width="1080.0" height="26.0" rx="13"/></clipPath>
+<g clip-path="url(#ibar)">
+<rect x="60.0" y="218.0" width="949.7" height="26.0" rx="0" fill="#2da44e"/>
+<rect x="1009.7" y="218.0" width="73.5" height="26.0" rx="0" fill="#e8604c"/>
+<line x1="1009.7" y1="218.0" x2="1009.7" y2="244.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="1083.3" y="218.0" width="56.7" height="26.0" rx="0" fill="#d4a017"/>
+<line x1="1083.3" y1="218.0" x2="1083.3" y2="244.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<circle cx="68.0" cy="271.0" r="8" fill="#2da44e"/>
+<path d="M64.4 271.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.0" y="276.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">negotiated (452)</text>
+<circle cx="247.5" cy="271.0" r="8" fill="#e8604c"/>
+<path d="M243.9 271.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="261.5" y="276.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">classical only, TLS 1.3 (35)</text>
+<path d="M507.1 263.0 L515.1 277.4 L499.1 277.4 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M507.1 268.2 v4.4" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="507.1" cy="274.8" r="1.2" fill="#ffffff"/>
+<text x="521.1" y="276.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">classical only, TLS 1.2 only (27)</text>
+<text x="60.0" y="342.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="0.8">BY SECTOR (GICS)</text>
+<text x="60.0" y="381.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Consumer Staples</text>
+<clipPath id="s0"><rect x="310.0" y="364.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s0)">
+<rect x="310.0" y="364.0" width="711.8" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="1021.8" y="364.0" width="22.2" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="1021.8" y1="364.0" x2="1021.8" y2="386.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="380.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">97%</text>
+<text x="1140.0" y="381.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">32 / 33</text>
+<text x="60.0" y="415.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Information Technology</text>
+<clipPath id="s1"><rect x="310.0" y="398.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s1)">
+<rect x="310.0" y="398.0" width="689.8" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="999.8" y="398.0" width="26.5" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="999.8" y1="398.0" x2="999.8" y2="420.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="1026.3" y="398.0" width="17.7" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="1026.3" y1="398.0" x2="1026.3" y2="420.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="414.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">94%</text>
+<text x="1140.0" y="415.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">78 / 83</text>
+<text x="60.0" y="449.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Financials</text>
+<clipPath id="s2"><rect x="310.0" y="432.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s2)">
+<rect x="310.0" y="432.0" width="685.7" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="995.7" y="432.0" width="29.0" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="995.7" y1="432.0" x2="995.7" y2="454.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="1024.7" y="432.0" width="19.3" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="1024.7" y1="432.0" x2="1024.7" y2="454.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="448.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">93%</text>
+<text x="1140.0" y="449.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">71 / 76</text>
+<text x="60.0" y="483.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Communication Services</text>
+<clipPath id="s3"><rect x="310.0" y="466.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s3)">
+<rect x="310.0" y="466.0" width="656.7" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="966.7" y="466.0" width="77.3" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="966.7" y1="466.0" x2="966.7" y2="488.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="482.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">89%</text>
+<text x="1140.0" y="483.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">17 / 19</text>
+<text x="60.0" y="517.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Industrials</text>
+<clipPath id="s4"><rect x="310.0" y="500.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s4)">
+<rect x="310.0" y="500.0" width="649.6" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="959.6" y="500.0" width="50.6" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="959.6" y1="500.0" x2="959.6" y2="522.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="1010.3" y="500.0" width="33.7" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="1010.3" y1="500.0" x2="1010.3" y2="522.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="516.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">89%</text>
+<text x="1140.0" y="517.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">77 / 87</text>
+<text x="60.0" y="551.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Real Estate</text>
+<clipPath id="s5"><rect x="310.0" y="534.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s5)">
+<rect x="310.0" y="534.0" width="636.1" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="946.1" y="534.0" width="48.9" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="946.1" y1="534.0" x2="946.1" y2="556.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="995.1" y="534.0" width="48.9" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="995.1" y1="534.0" x2="995.1" y2="556.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="550.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">87%</text>
+<text x="1140.0" y="551.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">26 / 30</text>
+<text x="60.0" y="585.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Consumer Discretionary</text>
+<clipPath id="s6"><rect x="310.0" y="568.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s6)">
+<rect x="310.0" y="568.0" width="629.1" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="939.1" y="568.0" width="59.9" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="939.1" y1="568.0" x2="939.1" y2="590.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="999.1" y="568.0" width="44.9" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="999.1" y1="568.0" x2="999.1" y2="590.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="584.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">86%</text>
+<text x="1140.0" y="585.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">42 / 49</text>
+<text x="60.0" y="619.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Health Care</text>
+<clipPath id="s7"><rect x="310.0" y="602.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s7)">
+<rect x="310.0" y="602.0" width="613.7" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="923.7" y="602.0" width="36.1" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="923.7" y1="602.0" x2="923.7" y2="624.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="959.8" y="602.0" width="84.2" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="959.8" y1="602.0" x2="959.8" y2="624.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="618.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">84%</text>
+<text x="1140.0" y="619.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">51 / 61</text>
+<text x="60.0" y="653.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Energy</text>
+<clipPath id="s8"><rect x="310.0" y="636.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s8)">
+<rect x="310.0" y="636.0" width="594.2" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="904.2" y="636.0" width="139.8" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="904.2" y1="636.0" x2="904.2" y2="658.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="652.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">81%</text>
+<text x="1140.0" y="653.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">17 / 21</text>
+<text x="60.0" y="687.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Materials</text>
+<clipPath id="s9"><rect x="310.0" y="670.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s9)">
+<rect x="310.0" y="670.0" width="550.5" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="860.5" y="670.0" width="91.8" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="860.5" y1="670.0" x2="860.5" y2="692.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="952.2" y="670.0" width="91.8" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="952.2" y1="670.0" x2="952.2" y2="692.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="686.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">75%</text>
+<text x="1140.0" y="687.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">18 / 24</text>
+<text x="60.0" y="721.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Utilities</text>
+<clipPath id="s10"><rect x="310.0" y="704.0" width="734.0" height="22.0" rx="6"/></clipPath>
+<g clip-path="url(#s10)">
+<rect x="310.0" y="704.0" width="544.6" height="22.0" rx="0" fill="#2da44e"/>
+<rect x="854.6" y="704.0" width="94.7" height="22.0" rx="0" fill="#e8604c"/>
+<line x1="854.6" y1="704.0" x2="854.6" y2="726.0" stroke="#ffffff" stroke-width="2"/>
+<rect x="949.3" y="704.0" width="94.7" height="22.0" rx="0" fill="#d4a017"/>
+<line x1="949.3" y1="704.0" x2="949.3" y2="726.0" stroke="#ffffff" stroke-width="2"/>
+</g>
+<text x="320.0" y="720.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start">74%</text>
+<text x="1140.0" y="721.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="15" font-weight="600" fill="#1f2328" text-anchor="end">23 / 31</text>
+<rect x="60.0" y="788.0" width="1080.0" height="714.0" rx="16" fill="#fff8f6" stroke="#f3c9c0" stroke-width="1"/>
+<text x="88.0" y="830.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#a4271b" text-anchor="start">Did not negotiate X25519MLKEM768</text>
+<text x="513.9" y="830.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#a4271b" text-anchor="start">largest company first</text>
+<text x="1112.0" y="830.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#a4271b" text-anchor="end">57 of 62 shown</text>
+<circle cx="96.0" cy="853.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 853.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="858.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">TLS 1.3, classical</text>
+<path d="M255.3 845.5 L262.8 859.0 L247.8 859.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M255.3 850.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="255.3" cy="856.6" r="1.2" fill="#ffffff"/>
+<text x="268.3" y="858.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">TLS 1.2 only</text>
+<text x="381.6" y="858.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">No tag: a second tool (OpenSSL) confirmed the result.</text>
+<rect x="88.0" y="871.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="115.5" y="883.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<text x="149.0" y="884.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">not checked with OpenSSL</text>
+<rect x="350.0" y="871.0" width="53.6" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="376.8" y="883.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">no alert</text>
+<text x="409.6" y="884.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">both tools saw a classical group chosen; the PQ-only hello got a reset, not a TLS alert</text>
+<path d="M96.0 911.5 L103.5 925.0 L88.5 925.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 916.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="922.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="924.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">MS</text>
+<text x="154.0" y="924.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.morganstanley.com</text>
+<circle cx="96.0" cy="949.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 949.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="954.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">NFLX</text>
+<text x="154.0" y="954.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.netflix.com</text>
+<path d="M96.0 971.5 L103.5 985.0 L88.5 985.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 976.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="982.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="984.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">GILD</text>
+<text x="154.0" y="984.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.gilead.com</text>
+<circle cx="96.0" cy="1009.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1009.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1014.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">UNP</text>
+<text x="154.0" y="1014.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.up.com</text>
+<circle cx="96.0" cy="1039.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1039.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1044.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">DHR</text>
+<text x="154.0" y="1044.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.danaher.com</text>
+<rect x="366.4" y="1031.0" width="53.6" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="393.2" y="1043.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">no alert</text>
+<circle cx="96.0" cy="1069.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1069.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1074.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">FTNT</text>
+<text x="154.0" y="1074.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.fortinet.com</text>
+<path d="M96.0 1091.5 L103.5 1105.0 L88.5 1105.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 1096.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="1102.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="1104.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">CVS</text>
+<text x="154.0" y="1104.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.cvshealth.com</text>
+<circle cx="96.0" cy="1129.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1129.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1134.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">GD</text>
+<text x="154.0" y="1134.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.gd.com</text>
+<path d="M96.0 1151.5 L103.5 1165.0 L88.5 1165.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 1156.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="1162.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="1164.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">CDNS</text>
+<text x="154.0" y="1164.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.cadence.com</text>
+<path d="M96.0 1181.5 L103.5 1195.0 L88.5 1195.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 1186.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="1192.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="1194.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">AMT</text>
+<text x="154.0" y="1194.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.americantower.com</text>
+<path d="M96.0 1211.5 L103.5 1225.0 L88.5 1225.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 1216.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="1222.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="1224.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">ITW</text>
+<text x="154.0" y="1224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.itw.com</text>
+<circle cx="96.0" cy="1249.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1249.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1254.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">FCX</text>
+<text x="154.0" y="1254.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.fcx.com</text>
+<circle cx="96.0" cy="1279.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1279.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1284.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">KMI</text>
+<text x="154.0" y="1284.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.kindermorgan.com</text>
+<circle cx="96.0" cy="1309.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1309.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1314.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">SLB</text>
+<text x="154.0" y="1314.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.slb.com</text>
+<path d="M96.0 1331.5 L103.5 1345.0 L88.5 1345.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 1336.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="1342.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="1344.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">AEP</text>
+<text x="154.0" y="1344.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.aep.com</text>
+<circle cx="96.0" cy="1369.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1369.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">CI</text>
+<text x="154.0" y="1374.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.thecignagroup.com</text>
+<path d="M96.0 1391.5 L103.5 1405.0 L88.5 1405.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M96.0 1396.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="96.0" cy="1402.6" r="1.2" fill="#ffffff"/>
+<text x="109.0" y="1404.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">COR</text>
+<text x="154.0" y="1404.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.cencora.com</text>
+<circle cx="96.0" cy="1429.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1429.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1434.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">DLR</text>
+<text x="154.0" y="1434.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.digitalrealty.com</text>
+<circle cx="96.0" cy="1459.0" r="7.5" fill="#e8604c"/>
+<path d="M92.6 1459.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="109.0" y="1464.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">PCAR</text>
+<text x="154.0" y="1464.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.paccar.com</text>
+<rect x="366.4" y="1451.0" width="53.6" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="393.2" y="1463.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">no alert</text>
+<path d="M442.0 911.5 L449.5 925.0 L434.5 925.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 916.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="922.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="924.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">NUE</text>
+<text x="500.0" y="924.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.nucor.com</text>
+<path d="M442.0 941.5 L449.5 955.0 L434.5 955.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 946.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="952.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="954.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">LHX</text>
+<text x="500.0" y="954.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.l3harris.com</text>
+<circle cx="442.0" cy="979.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 979.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="984.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">VST</text>
+<text x="500.0" y="984.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.vistracorp.com</text>
+<path d="M442.0 1001.5 L449.5 1015.0 L434.5 1015.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1006.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1012.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1014.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">BIIB</text>
+<text x="500.0" y="1014.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.biogen.com</text>
+<circle cx="442.0" cy="1039.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1039.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1044.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">ED</text>
+<text x="500.0" y="1044.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.coned.com</text>
+<path d="M442.0 1061.5 L449.5 1075.0 L434.5 1075.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1066.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1072.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1074.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">IQV</text>
+<text x="500.0" y="1074.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.iqvia.com</text>
+<path d="M442.0 1091.5 L449.5 1105.0 L434.5 1105.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1096.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1102.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1104.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">AMP</text>
+<text x="500.0" y="1104.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.ameriprise.com</text>
+<path d="M442.0 1121.5 L449.5 1135.0 L434.5 1135.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1126.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1132.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1134.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">PAYX</text>
+<text x="500.0" y="1134.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.paychex.com</text>
+<circle cx="442.0" cy="1159.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1159.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1164.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">PRU</text>
+<text x="500.0" y="1164.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.prudential.com</text>
+<path d="M442.0 1181.5 L449.5 1195.0 L434.5 1195.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1186.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1192.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1194.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">DHI</text>
+<text x="500.0" y="1194.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.drhorton.com</text>
+<path d="M442.0 1211.5 L449.5 1225.0 L434.5 1225.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1216.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1222.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1224.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">WEC</text>
+<text x="500.0" y="1224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.wecenergygroup.com</text>
+<circle cx="442.0" cy="1249.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1249.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1254.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">PEG</text>
+<text x="500.0" y="1254.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.pseg.com</text>
+<circle cx="442.0" cy="1279.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1279.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1284.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">MTD</text>
+<text x="500.0" y="1284.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.mt.com</text>
+<path d="M442.0 1301.5 L449.5 1315.0 L434.5 1315.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1306.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1312.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1314.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">ILMN</text>
+<text x="500.0" y="1314.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.illumina.com</text>
+<circle cx="442.0" cy="1339.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1339.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1344.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">OTIS</text>
+<text x="500.0" y="1344.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.otis.com</text>
+<circle cx="442.0" cy="1369.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1369.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">EXPE</text>
+<text x="500.0" y="1374.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.expediagroup.com</text>
+<rect x="712.4" y="1361.0" width="53.6" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="739.2" y="1373.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">no alert</text>
+<path d="M442.0 1391.5 L449.5 1405.0 L434.5 1405.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1396.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1402.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1404.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">DGX</text>
+<text x="500.0" y="1404.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.questdiagnostics.com</text>
+<path d="M442.0 1421.5 L449.5 1435.0 L434.5 1435.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M442.0 1426.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="442.0" cy="1432.6" r="1.2" fill="#ffffff"/>
+<text x="455.0" y="1434.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">ATO</text>
+<text x="500.0" y="1434.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.atmosenergy.com</text>
+<rect x="711.0" y="1421.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="738.5" y="1433.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="442.0" cy="1459.0" r="7.5" fill="#e8604c"/>
+<path d="M438.6 1459.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.0" y="1464.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">PPL</text>
+<text x="500.0" y="1464.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.pplweb.com</text>
+<rect x="711.0" y="1451.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="738.5" y="1463.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<path d="M788.0 911.5 L795.5 925.0 L780.5 925.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 916.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="922.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="924.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">WSM</text>
+<text x="846.0" y="924.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.williams-sonomainc.com</text>
+<rect x="1057.0" y="911.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="923.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="949.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 949.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="954.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">JBHT</text>
+<text x="846.0" y="954.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.jbhunt.com</text>
+<rect x="1057.0" y="941.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="953.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="979.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 979.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="984.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">SW</text>
+<text x="846.0" y="984.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.smurfitwestrock.com</text>
+<rect x="1057.0" y="971.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="983.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="1009.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1009.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1014.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">SWKS</text>
+<text x="846.0" y="1014.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.skyworksinc.com</text>
+<rect x="1058.4" y="1001.0" width="53.6" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="1085.2" y="1013.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">no alert</text>
+<circle cx="788.0" cy="1039.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1039.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1044.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">TPL</text>
+<text x="846.0" y="1044.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.texaspacific.com</text>
+<rect x="1057.0" y="1031.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1043.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<path d="M788.0 1061.5 L795.5 1075.0 L780.5 1075.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 1066.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="1072.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="1074.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">CF</text>
+<text x="846.0" y="1074.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.cfindustries.com</text>
+<rect x="1057.0" y="1061.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1073.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<path d="M788.0 1091.5 L795.5 1105.0 L780.5 1105.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 1096.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="1102.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="1104.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">TYL</text>
+<text x="846.0" y="1104.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.tylertech.com</text>
+<circle cx="788.0" cy="1129.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1129.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1134.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">APA</text>
+<text x="846.0" y="1134.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.apacorp.com</text>
+<rect x="1057.0" y="1121.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1133.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="1159.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1159.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1164.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">EG</text>
+<text x="846.0" y="1164.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.everestglobal.com</text>
+<rect x="1057.0" y="1151.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1163.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="1189.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1189.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1194.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">TXT</text>
+<text x="846.0" y="1194.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.textron.com</text>
+<rect x="1057.0" y="1181.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1193.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<path d="M788.0 1211.5 L795.5 1225.0 L780.5 1225.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 1216.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="1222.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="1224.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">AVY</text>
+<text x="846.0" y="1224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.averydennison.com</text>
+<rect x="1057.0" y="1211.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1223.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="1249.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1249.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1254.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">TRMB</text>
+<text x="846.0" y="1254.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.trimble.com</text>
+<rect x="1057.0" y="1241.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1253.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="1279.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1279.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1284.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">FDS</text>
+<text x="846.0" y="1284.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.factset.com</text>
+<rect x="1058.4" y="1271.0" width="53.6" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1"/>
+<text x="1085.2" y="1283.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">no alert</text>
+<path d="M788.0 1301.5 L795.5 1315.0 L780.5 1315.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 1306.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="1312.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="1314.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">DECK</text>
+<text x="846.0" y="1314.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.deckers.com</text>
+<circle cx="788.0" cy="1339.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1339.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1344.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">HRL</text>
+<text x="846.0" y="1344.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.hormelfoods.com</text>
+<rect x="1057.0" y="1331.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1343.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<path d="M788.0 1361.5 L795.5 1375.0 L780.5 1375.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 1366.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="1372.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="1374.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">CPT</text>
+<text x="846.0" y="1374.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">www.camdenliving.com</text>
+<circle cx="788.0" cy="1399.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1399.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1404.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">FRT</text>
+<text x="846.0" y="1404.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.federalrealty.com</text>
+<rect x="1057.0" y="1391.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1403.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<circle cx="788.0" cy="1429.0" r="7.5" fill="#e8604c"/>
+<path d="M784.6 1429.0 h6.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="801.0" y="1434.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">NCLH</text>
+<text x="846.0" y="1434.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.nclhltd.com</text>
+<rect x="1057.0" y="1421.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1433.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<path d="M788.0 1451.5 L795.5 1465.0 L780.5 1465.0 Z" fill="#d4a017" stroke="#d4a017" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M788.0 1456.4 v4.1" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="788.0" cy="1462.6" r="1.2" fill="#ffffff"/>
+<text x="801.0" y="1464.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#59636e" text-anchor="start">AOS</text>
+<text x="846.0" y="1464.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">www.aosmith.com</text>
+<rect x="1057.0" y="1451.0" width="55.0" height="18.0" rx="9" fill="#ffffff" stroke="#8c959f" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1084.5" y="1463.5" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#59636e" text-anchor="middle">Go only</text>
+<line x1="60" y1="1538.0" x2="1140" y2="1538.0" stroke="#d8dee4"/>
+<text x="60.0" y="1566.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Homepage host only; single scan on 2026-12-03 from one network, one IP per host; classical key exchange is not known to be broken.</text>
+<text x="60.0" y="1590.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">5 rows whose host choice is doubtful (PDD, MELI, XEL, STLD, CHTR) are left out here and listed in the table.</text>
+</svg>

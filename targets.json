@@ -1,0 +1,155 @@
+{
+  "_comment": "Publicly documented hostnames only. One host per surface. Mail entries name the domain; the probe looks up MX and tests the top-preference record (ties broken alphabetically) on port 25 with STARTTLS. 'extra' entries were added at the coordinator's request (literature comparison points); they appear in the detail table, not the 4-surface grid.",
+  "_comment_mail_service": "mail_submit / mail_access: documented client submission (587 STARTTLS) and access (993 implicit TLS) hostnames, all confirmed to resolve on 2026-12-02. Only EHLO and STARTTLS are sent on 587; nothing is sent on 993. 'na' marks a company with no such public service (rendered n/a, not probed).",
+  "companies": [
+    {
+      "name": "Amazon",
+      "homepage": "www.amazon.com",
+      "api": "s3.amazonaws.com",
+      "auth": "signin.aws.amazon.com",
+      "mail_domain": "amazon.com",
+      "mail_submit": {
+        "host": "email-smtp.us-east-1.amazonaws.com",
+        "port": 587,
+        "mode": "smtp-starttls"
+      },
+      "mail_access": {
+        "na": "SES is send-only; no public IMAP"
+      }
+    },
+    {
+      "name": "Anthropic",
+      "homepage": "www.anthropic.com",
+      "api": "api.anthropic.com",
+      "auth": "console.anthropic.com",
+      "mail_domain": "anthropic.com",
+      "extra": [
+        {
+          "surface": "app",
+          "host": "claude.ai"
+        }
+      ],
+      "mail_submit": {
+        "na": "no public mail service"
+      },
+      "mail_access": {
+        "na": "no public mail service"
+      }
+    },
+    {
+      "name": "Apple",
+      "homepage": "www.apple.com",
+      "api": "api.apple-cloudkit.com",
+      "auth": "appleid.apple.com",
+      "mail_domain": "apple.com",
+      "mail_submit": {
+        "host": "smtp.mail.me.com",
+        "port": 587,
+        "mode": "smtp-starttls"
+      },
+      "mail_access": {
+        "host": "imap.mail.me.com",
+        "port": 993,
+        "mode": "implicit-tls"
+      }
+    },
+    {
+      "name": "Cloudflare",
+      "homepage": "www.cloudflare.com",
+      "api": "api.cloudflare.com",
+      "auth": "dash.cloudflare.com",
+      "mail_domain": "cloudflare.com",
+      "mail_submit": {
+        "na": "no public mail service"
+      },
+      "mail_access": {
+        "na": "no public mail service"
+      }
+    },
+    {
+      "name": "Google",
+      "homepage": "www.google.com",
+      "api": "www.googleapis.com",
+      "auth": "accounts.google.com",
+      "mail_domain": "google.com",
+      "extra": [
+        {
+          "surface": "api-2",
+          "host": "generativelanguage.googleapis.com"
+        }
+      ],
+      "mail_submit": {
+        "host": "smtp.gmail.com",
+        "port": 587,
+        "mode": "smtp-starttls"
+      },
+      "mail_access": {
+        "host": "imap.gmail.com",
+        "port": 993,
+        "mode": "implicit-tls"
+      }
+    },
+    {
+      "name": "Microsoft",
+      "homepage": "www.microsoft.com",
+      "api": "graph.microsoft.com",
+      "auth": "login.microsoftonline.com",
+      "mail_domain": "microsoft.com",
+      "extra": [
+        {
+          "surface": "api-2",
+          "host": "management.azure.com"
+        },
+        {
+          "surface": "homepage-2",
+          "host": "azure.microsoft.com"
+        }
+      ],
+      "mail_submit": {
+        "host": "smtp.office365.com",
+        "port": 587,
+        "mode": "smtp-starttls"
+      },
+      "mail_access": {
+        "host": "outlook.office365.com",
+        "port": 993,
+        "mode": "implicit-tls"
+      }
+    },
+    {
+      "name": "OpenAI",
+      "homepage": "openai.com",
+      "api": "api.openai.com",
+      "auth": "auth.openai.com",
+      "mail_domain": "openai.com",
+      "extra": [
+        {
+          "surface": "app",
+          "host": "chatgpt.com"
+        }
+      ],
+      "mail_submit": {
+        "na": "no public mail service"
+      },
+      "mail_access": {
+        "na": "no public mail service"
+      }
+    },
+    {
+      "name": "Oracle",
+      "homepage": "www.oracle.com",
+      "api": "iaas.us-ashburn-1.oraclecloud.com",
+      "auth": "signon.oracle.com",
+      "mail_domain": "oracle.com",
+      "_note": "login.oracle.com returned NXDOMAIN on 2026-12-02, so signon.oracle.com (Oracle account sign-in) is used instead. API = documented OCI Core Services regional endpoint.",
+      "mail_submit": {
+        "host": "smtp.email.us-ashburn-1.oci.oraclecloud.com",
+        "port": 587,
+        "mode": "smtp-starttls"
+      },
+      "mail_access": {
+        "na": "OCI Email Delivery is send-only; no public IMAP"
+      }
+    }
+  ]
+}

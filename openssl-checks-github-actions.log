@@ -1,0 +1,44 @@
+# OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+# runner: Linux X64  2026-12-03T07:48:55Z
+=== login.microsoftonline.com:443 [-groups X25519MLKEM768] 2026-12-03T07:48:55Z
+Connecting to 20.190.155.65
+write:errno=104
+=== login.microsoftonline.com:443 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T07:48:57Z
+Connecting to 20.190.155.130
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=WA, L=Redmond, O=Microsoft Corporation, CN=stamp2.login.microsoftonline.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+=== graph.microsoft.com:443 [-groups X25519MLKEM768] 2026-12-03T07:48:59Z
+Connecting to 20.190.155.160
+write:errno=104
+=== graph.microsoft.com:443 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T07:49:01Z
+Connecting to 40.126.27.96
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=WA, L=Redmond, O=Microsoft Corporation, CN=graph.microsoft.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+=== management.azure.com:443 [-groups X25519MLKEM768] 2026-12-03T07:49:03Z
+Connecting to 4.150.240.10
+write:errno=104
+=== management.azure.com:443 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T07:49:05Z
+Connecting to 4.150.240.10
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=WA, L=Redmond, O=Microsoft Corporation, CN=edge.management.azure.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE

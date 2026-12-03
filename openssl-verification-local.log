@@ -1,0 +1,194 @@
+=== graph.microsoft.com @ 20.190.132.40  [-groups X25519MLKEM768]  2026-12-03T07:23:49Z
+write:errno=54
+--- graph.microsoft.com @ 20.190.132.40  [-groups X25519MLKEM768:X25519:P-256]
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Washington, L=Redmond, O=Microsoft Corporation, CN=graph.microsoft.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+=== login.microsoftonline.com @ 20.190.151.67  [-groups X25519MLKEM768]  2026-12-03T07:23:51Z
+write:errno=54
+--- login.microsoftonline.com @ 20.190.151.67  [-groups X25519MLKEM768:X25519:P-256]
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=WA, L=Redmond, O=Microsoft Corporation, CN=stamp2.login.microsoftonline.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+=== management.azure.com @ 4.150.240.10  [-groups X25519MLKEM768]  2026-12-03T07:23:54Z
+write:errno=54
+--- management.azure.com @ 4.150.240.10  [-groups X25519MLKEM768:X25519:P-256]
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=WA, L=Redmond, O=Microsoft Corporation, CN=edge.management.azure.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+=== www.microsoft.com @ 23.62.177.155  [-groups X25519MLKEM768]  2026-12-03T07:23:56Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=WA, L=Redmond, O=Microsoft Corporation, CN=www.microsoft.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+=== api.anthropic.com @ 160.79.104.10  [-groups X25519MLKEM768]  2026-12-03T07:23:57Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=api.anthropic.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+=== api.openai.com @ 162.159.140.245  [-groups X25519MLKEM768]  2026-12-03T07:23:58Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=api.openai.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+=== appleid.apple.com @ 17.23.96.16  [-groups X25519MLKEM768]  2026-12-03T07:23:59Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: businessCategory=Private Organization, jurisdictionC=US, jurisdictionST=California, serialNumber=C0806592, C=US, ST=California, L=Cupertino, O=Apple Inc., CN=account.apple.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+=== signin.aws.amazon.com @ 3.2.8.2  [-groups X25519MLKEM768]  2026-12-03T07:24:00Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=us-east-1.signin.aws
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+=== accounts.google.com @ 142.250.101.84  [-groups X25519MLKEM768]  2026-12-03T07:24:01Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=accounts.google.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+=== iaas.us-ashburn-1.oraclecloud.com @ 140.91.11.14  [-groups X25519MLKEM768]  2026-12-03T07:24:03Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=US, ST=California, L=Redwood City, O=Oracle Corporation, CN=*.us-ashburn-1.oraclecloud.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+--- graph.microsoft.com @ 20.190.132.40 [-groups X25519MLKEM768:X25519:P-256, full]
+Peer signature type: rsa_pss_rsae_sha256
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 2048 bit
+--- login.microsoftonline.com @ 20.190.151.67 [-groups X25519MLKEM768:X25519:P-256, full]
+Peer signature type: rsa_pss_rsae_sha256
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 2048 bit
+--- management.azure.com @ 4.150.240.10 [-groups X25519MLKEM768:X25519:P-256, full]
+Peer signature type: rsa_pss_rsae_sha256
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 2048 bit
+>>> TLS 1.3, Handshake [length 05f5], ClientHello
+<<< TLS 1.3, Handshake [length 0058], ServerHello
+>>> TLS 1.3, Handshake [length 0176], ClientHello
+<<< TLS 1.3, Handshake [length 009b], ServerHello
+<<< TLS 1.3, Handshake [length 0006], EncryptedExtensions
+<<< TLS 1.3, Handshake [length 1618], Certificate
+<<< TLS 1.3, Handshake [length 0108], CertificateVerify
+<<< TLS 1.3, Handshake [length 0034], Finished
+>>> TLS 1.3, Handshake [length 0034], Finished
+Peer Temp Key: ECDH, prime256v1, 256 bits
+--- login.microsoftonline.com @ 20.190.151.67 -msg
+>>> TLS 1.3, Handshake [length 05fb], ClientHello
+<<< TLS 1.3, Handshake [length 0058], ServerHello
+>>> TLS 1.3, Handshake [length 017c], ClientHello
+<<< TLS 1.3, Handshake [length 009b], ServerHello
+Peer Temp Key: ECDH, prime256v1, 256 bits
+--- management.azure.com @ 4.150.240.10 -msg
+>>> TLS 1.3, Handshake [length 05f6], ClientHello
+<<< TLS 1.3, Handshake [length 0058], ServerHello
+>>> TLS 1.3, Handshake [length 0177], ClientHello
+<<< TLS 1.3, Handshake [length 009b], ServerHello
+Peer Temp Key: ECDH, prime256v1, 256 bits
+--- login.microsoftonline.com alt IP 20.190.151.68 PQ-only
+write:errno=54
+
+# Mail submission/access checks (added after the 2026-12-03 mail scan), OpenSSL 4.1.0 23 Oct 2026 (Library: OpenSSL 4.1.0 23 Oct 2026)
+=== smtp.office365.com:587 @ 52.96.104.210  [-starttls smtp -groups X25519MLKEM768]  2026-12-03T07:39:33Z
+80D7A8F801000000:error:0A000126:SSL routines::unexpected eof while reading:ssl/record/rec_layer_s3.c:702:
+exit=1
+--- smtp.office365.com:587 @ 52.96.104.210  [-starttls smtp -groups X25519MLKEM768:X25519:P-256]  2026-12-03T07:39:36Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Requested Signature Algorithms: rsa_pss_rsae_sha256:rsa_pss_rsae_sha384:rsa_pss_rsae_sha512:rsa_pkcs1_sha256:rsa_pkcs1_sha384:rsa_pkcs1_sha1:ecdsa_secp256r1_sha256:ecdsa_secp384r1_sha384:ecdsa_sha1:dsa_sha1:rsa_pkcs1_sha512:ecdsa_secp521r1_sha512
+Peer certificate: C=US, ST=Washington, L=Redmond, O=Microsoft Corporation, CN=outlook.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+250 SMTPUTF8
+DONE
+exit=0
+=== outlook.office365.com:993 @ 40.99.230.2  [-groups X25519MLKEM768]  2026-12-03T07:39:38Z
+80D7A8F801000000:error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version:ssl/record/rec_layer_s3.c:910:SSL alert number 70
+exit=1
+--- outlook.office365.com:993 @ 40.99.230.2  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T07:39:41Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=Washington, L=Redmond, O=Microsoft Corporation, CN=outlook.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE
+exit=0
+=== smtp.gmail.com:587 @ 74.125.137.108  [-starttls smtp -groups X25519MLKEM768]  2026-12-03T07:39:43Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Requested Signature Algorithms: ecdsa_secp256r1_sha256:rsa_pss_rsae_sha256:rsa_pkcs1_sha256:ecdsa_secp384r1_sha384:rsa_pss_rsae_sha384:rsa_pkcs1_sha384:rsa_pss_rsae_sha512:rsa_pkcs1_sha512:rsa_pkcs1_sha1
+Peer certificate: CN=smtp.gmail.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+250 LIMITS MAILMAX=1000 RCPTMAX=100
+DONE
+exit=0
+=== imap.gmail.com:993 @ 142.250.141.109  [-groups X25519MLKEM768]  2026-12-03T07:39:45Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=imap.gmail.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+exit=0
+
+## Second-method checks for Apple, Amazon SES and Oracle mail cells, 2026-12-03T15:48:13Z
+=== smtp.mail.me.com:587 [-groups X25519MLKEM768] 2026-12-03T15:48:13Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+=== smtp.mail.me.com:587 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T15:48:19Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Peer Temp Key: X25519, 253 bits
+=== imap.mail.me.com:993 [-groups X25519MLKEM768] 2026-12-03T15:48:25Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+=== imap.mail.me.com:993 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T15:48:31Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Peer Temp Key: X25519, 253 bits
+=== email-smtp.us-east-1.amazonaws.com:587 [-groups X25519MLKEM768] 2026-12-03T15:48:37Z
+80D7A8F801000000:error:0A0003F2:SSL routines:ssl3_read_bytes:tls alert unexpected message:ssl/record/rec_layer_s3.c:910:SSL alert number 10
+=== email-smtp.us-east-1.amazonaws.com:587 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T15:48:43Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Peer Temp Key: X25519, 253 bits
+=== smtp.email.us-ashburn-1.oci.oraclecloud.com:587 [-groups X25519MLKEM768] 2026-12-03T15:48:49Z
+80D7A8F801000000:error:0A0003F2:SSL routines:ssl3_read_bytes:tls alert unexpected message:ssl/record/rec_layer_s3.c:910:SSL alert number 10
+=== smtp.email.us-ashburn-1.oci.oraclecloud.com:587 [-groups X25519MLKEM768:X25519:P-256] 2026-12-03T15:48:55Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Peer Temp Key: ECDH, prime256v1, 256 bits

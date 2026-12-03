@@ -1,0 +1,102 @@
+{
+  "_comment": "Content of assets/famous-card.svg (X share card #2, the 200 well-known hosts). make_graphics.py checks every entry against the named results file: each listed host, or every host of 'org', must have the status of its column. Use 'org' (the JSON company name) only when the label names the whole organisation; use 'hosts' with a host-specific label otherwise. Every entry comes from results-famous-local.json, the same scan as the number. The big number is (hosts that did not negotiate X25519MLKEM768) / (all hosts) in number.results; the one error host is in neither group.",
+  "headline_lines": [
+    "well-known web hosts don't",
+    "negotiate post-quantum TLS"
+  ],
+  "number": {
+    "results": "results-famous-local.json"
+  },
+  "classical_title": [
+    "Does not negotiate",
+    "post-quantum X25519MLKEM768"
+  ],
+  "pq_title": [
+    "Negotiates",
+    "post-quantum X25519MLKEM768"
+  ],
+  "footer": "github.com/OjasMor/pq-tls-audit  ·  one scan, 2026-12-03  ·  exact hostnames tested; classical encryption is not known to be broken",
+  "classical": [
+    {
+      "label": "GitHub",
+      "results": "results-famous-local.json",
+      "org": "GitHub"
+    },
+    {
+      "label": "Stripe",
+      "results": "results-famous-local.json",
+      "org": "Stripe"
+    },
+    {
+      "label": "Slack",
+      "results": "results-famous-local.json",
+      "org": "Slack"
+    },
+    {
+      "label": "Netflix",
+      "results": "results-famous-local.json",
+      "org": "Netflix"
+    },
+    {
+      "label": "Wikipedia",
+      "results": "results-famous-local.json",
+      "org": "Wikipedia"
+    },
+    {
+      "label": "Salesforce login",
+      "results": "results-famous-local.json",
+      "hosts": [
+        "login.salesforce.com"
+      ]
+    },
+    {
+      "label": "Citi",
+      "results": "results-famous-local.json",
+      "org": "Citi"
+    },
+    {
+      "label": "CrowdStrike Falcon",
+      "results": "results-famous-local.json",
+      "hosts": [
+        "falcon.crowdstrike.com"
+      ]
+    }
+  ],
+  "pq": [
+    {
+      "label": "NSA",
+      "results": "results-famous-local.json",
+      "org": "NSA"
+    },
+    {
+      "label": "CISA",
+      "results": "results-famous-local.json",
+      "org": "CISA"
+    },
+    {
+      "label": "NIST",
+      "results": "results-famous-local.json",
+      "org": "NIST"
+    },
+    {
+      "label": "White House",
+      "results": "results-famous-local.json",
+      "org": "White House"
+    },
+    {
+      "label": "Chase",
+      "results": "results-famous-local.json",
+      "org": "JPMorgan Chase"
+    },
+    {
+      "label": "Bank of America",
+      "results": "results-famous-local.json",
+      "org": "Bank of America"
+    },
+    {
+      "label": "Signal",
+      "results": "results-famous-local.json",
+      "org": "Signal"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "_comment": "Content of assets/index-card.svg (X share card #1, S&P 500 + Nasdaq-100 homepages). make_graphics.py checks every listed host against results-index-local.json: it must be classified classical_only (not classical_only_reset), marked OpenSSL-confirmed in ANALYSIS-index-local.md, and not in its doubtful list. The big number is (hosts that did not negotiate X25519MLKEM768) / (all hosts); the green line's numbers are computed from the JSON and the ANALYSIS edge table.",
+  "headline_lines": [
+    "S&P 500 + Nasdaq-100 homepages",
+    "don't negotiate post-quantum TLS"
+  ],
+  "classical_title": "Does not negotiate X25519MLKEM768",
+  "pq_line": "{pq} do. {cdn_pct}% of those sit behind a CDN.",
+  "footer": "github.com/OjasMor/pq-tls-audit  ·  homepage host only  ·  one scan, 2026-12-03  ·  classical encryption is not known to be broken",
+  "pill_size": 46,
+  "classical": [
+    {
+      "label": "Netflix",
+      "hosts": [
+        "www.netflix.com"
+      ]
+    },
+    {
+      "label": "Morgan Stanley",
+      "hosts": [
+        "www.morganstanley.com"
+      ]
+    },
+    {
+      "label": "CVS Health",
+      "hosts": [
+        "www.cvshealth.com"
+      ]
+    },
+    {
+      "label": "Gilead",
+      "hosts": [
+        "www.gilead.com"
+      ]
+    },
+    {
+      "label": "General Dynamics",
+      "hosts": [
+        "www.gd.com"
+      ]
+    },
+    {
+      "label": "Fortinet",
+      "hosts": [
+        "www.fortinet.com"
+      ]
+    },
+    {
+      "label": "Union Pacific",
+      "hosts": [
+        "www.up.com"
+      ]
+    },
+    {
+      "label": "Cigna",
+      "hosts": [
+        "www.thecignagroup.com"
+      ]
+    },
+    {
+      "label": "L3Harris",
+      "hosts": [
+        "www.l3harris.com"
+      ]
+    },
+    {
+      "label": "Prudential",
+      "hosts": [
+        "www.prudential.com"
+      ]
+    },
+    {
+      "label": "Con Edison",
+      "hosts": [
+        "www.coned.com"
+      ]
+    },
+    {
+      "label": "Paychex",
+      "hosts": [
+        "www.paychex.com"
+      ]
+    },
+    {
+      "label": "Kinder Morgan",
+      "hosts": [
+        "www.kindermorgan.com"
+      ]
+    },
+    {
+      "label": "SLB",
+      "hosts": [
+        "www.slb.com"
+      ]
+    }
+  ]
+}

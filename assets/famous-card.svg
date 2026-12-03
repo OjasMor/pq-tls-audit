@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">27 of 200 well-known web hosts don't negotiate post-quantum TLS</title>
+<desc id="d">27 of 200 well-known web hosts don't negotiate post-quantum TLS.  Does not negotiate X25519MLKEM768: GitHub, Stripe, Slack, Netflix, Wikipedia, Salesforce login, Citi, CrowdStrike Falcon. Negotiates it: NSA, CISA, NIST, White House, Chase, Bank of America, Signal. github.com/OjasMor/pq-tls-audit  ·  one scan, 2026-12-03  ·  exact hostnames tested; classical encryption is not known to be broken</desc>
+<rect width="1600" height="900" fill="#0d1117"/>
+<text x="72.0" y="196.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="128" font-weight="800" fill="#f47067" text-anchor="start">27</text>
+<text x="228.3" y="196.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="79.36" font-weight="700" fill="#9198a1" text-anchor="start">/200</text>
+<text x="439.5" y="132.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#f0f6fc" text-anchor="start">well-known web hosts don't</text>
+<text x="439.5" y="190.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#f0f6fc" text-anchor="start">negotiate post-quantum TLS</text>
+<rect x="72.0" y="252.0" width="704.0" height="3.0" rx="0" fill="#f47067"/>
+<circle cx="92.0" cy="306.0" r="20" fill="#f47067"/>
+<path d="M82.4 306.0 h19.2" stroke="#0d1117" stroke-width="5.2" stroke-linecap="round"/>
+<text x="128.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffc1b8" text-anchor="start">Does not negotiate</text>
+<text x="128.0" y="360.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#ffc1b8" text-anchor="start">post-quantum X25519MLKEM768</text>
+<rect x="72.0" y="388.0" width="202.7" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="108.9" cy="419.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M101.7 419.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="137.8" y="430.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">GitHub</text>
+<rect x="288.7" y="388.0" width="184.6" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="325.6" cy="419.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M318.4 419.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="354.5" y="430.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Stripe</text>
+<rect x="487.3" y="388.0" width="178.5" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="524.1" cy="419.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M517.0 419.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="553.0" y="430.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Slack</text>
+<rect x="72.0" y="466.0" width="190.6" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="108.9" cy="497.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M101.7 497.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="137.8" y="508.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Netflix</text>
+<rect x="276.6" y="466.0" width="247.1" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="313.5" cy="497.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M306.3 497.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="342.3" y="508.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Wikipedia</text>
+<rect x="72.0" y="544.0" width="348.0" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="108.9" cy="575.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M101.7 575.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="137.8" y="586.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Salesforce login</text>
+<rect x="434.0" y="544.0" width="142.2" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="470.8" cy="575.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M463.7 575.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="499.7" y="586.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Citi</text>
+<rect x="72.0" y="622.0" width="406.4" height="62.0" rx="31.0" fill="#3a1714" stroke="#f47067" stroke-width="2"/>
+<circle cx="108.9" cy="653.0" r="14.879999999999999" fill="#f47067"/>
+<path d="M101.7 653.0 h14.3" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round"/>
+<text x="137.8" y="664.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">CrowdStrike Falcon</text>
+<rect x="824.0" y="252.0" width="704.0" height="3.0" rx="0" fill="#3fb950"/>
+<circle cx="844.0" cy="306.0" r="20" fill="#3fb950"/>
+<path d="M835.0 306.4 l6.6 6.6 l12.0 -13.0" fill="none" stroke="#0d1117" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#aff5b4" text-anchor="start">Negotiates</text>
+<text x="880.0" y="360.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#aff5b4" text-anchor="start">post-quantum X25519MLKEM768</text>
+<rect x="824.0" y="388.0" width="164.4" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="860.9" cy="419.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M854.2 419.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="889.8" y="430.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">NSA</text>
+<rect x="1002.4" y="388.0" width="174.5" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="1039.3" cy="419.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M1032.6 419.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1068.1" y="430.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">CISA</text>
+<rect x="1190.9" y="388.0" width="172.4" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="1227.7" cy="419.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M1221.0 419.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1256.6" y="430.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">NIST</text>
+<rect x="824.0" y="466.0" width="297.5" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="860.9" cy="497.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M854.2 497.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="889.8" y="508.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">White House</text>
+<rect x="1135.5" y="466.0" width="194.7" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="1172.4" cy="497.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M1165.7 497.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1201.3" y="508.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Chase</text>
+<rect x="824.0" y="544.0" width="356.0" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="860.9" cy="575.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M854.2 575.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="889.8" y="586.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Bank of America</text>
+<rect x="1194.0" y="544.0" width="190.6" height="62.0" rx="31.0" fill="#0f2e1b" stroke="#3fb950" stroke-width="2"/>
+<circle cx="1230.9" cy="575.0" r="14.879999999999999" fill="#3fb950"/>
+<path d="M1224.2 575.3 l4.9 4.9 l8.9 -9.7" fill="none" stroke="#0d1117" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1259.8" y="586.2" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start">Signal</text>
+<text x="72.0" y="828.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#9198a1" text-anchor="start">github.com/OjasMor/pq-tls-audit  ·  one scan, 2026-12-03  ·  exact hostnames tested; classical encryption is not known to be broken</text>
+</svg>

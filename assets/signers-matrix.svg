@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="t d">
+<title id="t">Post-quantum key exchange on the endpoints of the eight co-signers of the 2026-12-02 statement</title>
+<desc id="d">Matrix of 8 companies by 6 surfaces showing whether X25519MLKEM768 was negotiated. Amazon: Homepage PQ, API PQ, Login PQ, Inbound mail not testable, Mail submission classical only, Mailbox access n/a. Anthropic: Homepage PQ, API PQ, Login PQ, Inbound mail PQ, Mail submission n/a, Mailbox access n/a. Apple: Homepage PQ, API PQ, Login PQ, Inbound mail classical only, Mail submission classical only, Mailbox access classical only. Cloudflare: Homepage PQ, API PQ, Login PQ, Inbound mail PQ, Mail submission n/a, Mailbox access n/a. Google: Homepage PQ, API PQ, Login PQ, Inbound mail PQ, Mail submission PQ, Mailbox access PQ. Microsoft: Homepage PQ, API classical only, Login classical only, Inbound mail classical only, Mail submission classical only, Mailbox access classical only. OpenAI: Homepage PQ, API PQ, Login PQ, Inbound mail PQ, Mail submission n/a, Mailbox access n/a. Oracle: Homepage PQ, API PQ, Login PQ, Inbound mail classical only, Mail submission classical only, Mailbox access n/a.</desc>
+<rect x="0.5" y="0.5" width="1199" height="839" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<text x="60.0" y="70.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#1f2328" text-anchor="start">Do the eight co-signers negotiate post-quantum TLS?</text>
+<text x="60.0" y="104.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#59636e" text-anchor="start">Co-signers of the 2026-12-02 statement  ·  X25519MLKEM768  ·  scan 2026-12-03 UTC  ·  github.com/OjasMor/pq-tls-audit</text>
+<circle cx="68.0" cy="145.0" r="8" fill="#2da44e"/>
+<path d="M64.4 145.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.0" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">PQ: negotiated X25519MLKEM768</text>
+<circle cx="388.9" cy="145.0" r="8" fill="#e8604c"/>
+<path d="M385.3 145.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="402.9" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">classical only</text>
+<circle cx="544.8" cy="145.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M541.6 145.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="558.8" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">n/a: no such service</text>
+<circle cx="751.6" cy="145.0" r="7.2" fill="none" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2.4 2"/>
+<text x="751.6" y="148.6" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#57606a" text-anchor="middle">?</text>
+<text x="765.6" y="150.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start">not testable</text>
+<text x="287.5" y="204.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Homepage</text>
+<text x="287.5" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="14" font-weight="400" fill="#818b98" text-anchor="middle">:443</text>
+<text x="442.5" y="204.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">API</text>
+<text x="442.5" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="14" font-weight="400" fill="#818b98" text-anchor="middle">:443</text>
+<text x="597.5" y="204.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Login</text>
+<text x="597.5" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="14" font-weight="400" fill="#818b98" text-anchor="middle">:443</text>
+<text x="752.5" y="204.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Inbound mail</text>
+<text x="752.5" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="14" font-weight="400" fill="#818b98" text-anchor="middle">MX :25</text>
+<text x="907.5" y="204.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Mail submission</text>
+<text x="907.5" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="14" font-weight="400" fill="#818b98" text-anchor="middle">:587</text>
+<text x="1062.5" y="204.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Mailbox access</text>
+<text x="1062.5" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="14" font-weight="400" fill="#818b98" text-anchor="middle">:993</text>
+<rect x="46.0" y="237.0" width="1108.0" height="62.0" rx="12" fill="#f6f8fa"/>
+<text x="60.0" y="275.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Amazon</text>
+<rect x="215.0" y="243.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="268.0" r="8" fill="#2da44e"/>
+<path d="M266.8 268.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="274.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="243.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="268.0" r="8" fill="#2da44e"/>
+<path d="M421.8 268.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="274.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="243.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="268.0" r="8" fill="#2da44e"/>
+<path d="M576.8 268.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="274.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="243.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#c3cad2" stroke-width="1"/>
+<circle cx="704.7" cy="268.0" r="7.2" fill="none" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2.4 2"/>
+<text x="704.7" y="271.6" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#57606a" text-anchor="middle">?</text>
+<text x="720.7" y="274.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">not testable</text>
+<rect x="835.0" y="243.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="869.2" cy="268.0" r="8" fill="#e8604c"/>
+<path d="M865.6 268.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="885.2" y="274.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="990.0" y="243.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="1046.7" cy="268.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M1043.5 268.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="1062.7" y="274.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<text x="60.0" y="339.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Anthropic</text>
+<rect x="215.0" y="307.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="332.0" r="8" fill="#2da44e"/>
+<path d="M266.8 332.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="338.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="307.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="332.0" r="8" fill="#2da44e"/>
+<path d="M421.8 332.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="338.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="307.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="332.0" r="8" fill="#2da44e"/>
+<path d="M576.8 332.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="338.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="307.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="735.4" cy="323.0" r="8" fill="#2da44e"/>
+<path d="M731.8 323.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="751.4" y="329.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<text x="752.5" y="348.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#116329" text-anchor="middle">Google-hosted</text>
+<rect x="835.0" y="307.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="891.7" cy="332.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M888.5 332.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="907.7" y="338.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<rect x="990.0" y="307.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="1046.7" cy="332.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M1043.5 332.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="1062.7" y="338.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<rect x="46.0" y="365.0" width="1108.0" height="62.0" rx="12" fill="#f6f8fa"/>
+<text x="60.0" y="403.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Apple</text>
+<rect x="215.0" y="371.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="396.0" r="8" fill="#2da44e"/>
+<path d="M266.8 396.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="402.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="371.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="396.0" r="8" fill="#2da44e"/>
+<path d="M421.8 396.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="402.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="371.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="396.0" r="8" fill="#2da44e"/>
+<path d="M576.8 396.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="402.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="371.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="714.2" cy="396.0" r="8" fill="#e8604c"/>
+<path d="M710.6 396.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="730.2" y="402.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="835.0" y="371.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="869.2" cy="396.0" r="8" fill="#e8604c"/>
+<path d="M865.6 396.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="885.2" y="402.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="990.0" y="371.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="1024.2" cy="396.0" r="8" fill="#e8604c"/>
+<path d="M1020.6 396.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1040.2" y="402.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<text x="60.0" y="467.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Cloudflare</text>
+<rect x="215.0" y="435.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="460.0" r="8" fill="#2da44e"/>
+<path d="M266.8 460.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="466.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="435.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="460.0" r="8" fill="#2da44e"/>
+<path d="M421.8 460.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="466.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="435.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="460.0" r="8" fill="#2da44e"/>
+<path d="M576.8 460.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="466.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="435.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="735.4" cy="460.0" r="8" fill="#2da44e"/>
+<path d="M731.8 460.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="751.4" y="466.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="835.0" y="435.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="891.7" cy="460.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M888.5 460.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="907.7" y="466.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<rect x="990.0" y="435.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="1046.7" cy="460.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M1043.5 460.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="1062.7" y="466.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<rect x="46.0" y="493.0" width="1108.0" height="62.0" rx="12" fill="#f6f8fa"/>
+<text x="60.0" y="531.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Google</text>
+<rect x="215.0" y="499.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="524.0" r="8" fill="#2da44e"/>
+<path d="M266.8 524.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="530.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="499.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="524.0" r="8" fill="#2da44e"/>
+<path d="M421.8 524.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="530.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="499.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="524.0" r="8" fill="#2da44e"/>
+<path d="M576.8 524.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="530.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="499.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="735.4" cy="524.0" r="8" fill="#2da44e"/>
+<path d="M731.8 524.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="751.4" y="530.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="835.0" y="499.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="890.4" cy="524.0" r="8" fill="#2da44e"/>
+<path d="M886.8 524.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="906.4" y="530.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="990.0" y="499.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="1045.4" cy="524.0" r="8" fill="#2da44e"/>
+<path d="M1041.8 524.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1061.4" y="530.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<text x="60.0" y="595.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Microsoft</text>
+<rect x="215.0" y="563.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="588.0" r="8" fill="#2da44e"/>
+<path d="M266.8 588.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="563.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="404.2" cy="588.0" r="8" fill="#e8604c"/>
+<path d="M400.6 588.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420.2" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="525.0" y="563.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="559.2" cy="588.0" r="8" fill="#e8604c"/>
+<path d="M555.6 588.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="575.2" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="680.0" y="563.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="714.2" cy="588.0" r="8" fill="#e8604c"/>
+<path d="M710.6 588.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="730.2" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="835.0" y="563.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="869.2" cy="588.0" r="8" fill="#e8604c"/>
+<path d="M865.6 588.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="885.2" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="990.0" y="563.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="1024.2" cy="588.0" r="8" fill="#e8604c"/>
+<path d="M1020.6 588.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1040.2" y="594.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="46.0" y="621.0" width="1108.0" height="62.0" rx="12" fill="#f6f8fa"/>
+<text x="60.0" y="659.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">OpenAI</text>
+<rect x="215.0" y="627.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="652.0" r="8" fill="#2da44e"/>
+<path d="M266.8 652.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="658.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="627.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="652.0" r="8" fill="#2da44e"/>
+<path d="M421.8 652.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="658.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="627.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="652.0" r="8" fill="#2da44e"/>
+<path d="M576.8 652.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="658.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="627.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="735.4" cy="643.0" r="8" fill="#2da44e"/>
+<path d="M731.8 643.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="751.4" y="649.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<text x="752.5" y="668.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#116329" text-anchor="middle">Google-hosted</text>
+<rect x="835.0" y="627.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="891.7" cy="652.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M888.5 652.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="907.7" y="658.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<rect x="990.0" y="627.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="1046.7" cy="652.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M1043.5 652.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="1062.7" y="658.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<text x="60.0" y="723.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start">Oracle</text>
+<rect x="215.0" y="691.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="270.4" cy="716.0" r="8" fill="#2da44e"/>
+<path d="M266.8 716.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.4" y="722.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="370.0" y="691.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="425.4" cy="716.0" r="8" fill="#2da44e"/>
+<path d="M421.8 716.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441.4" y="722.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="525.0" y="691.0" width="145.0" height="50.0" rx="10" fill="#dafbe1" stroke="#8ddb9e" stroke-width="1"/>
+<circle cx="580.4" cy="716.0" r="8" fill="#2da44e"/>
+<path d="M576.8 716.2 l2.6 2.6 l4.8 -5.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="596.4" y="722.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#116329" text-anchor="start">PQ</text>
+<rect x="680.0" y="691.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="714.2" cy="707.0" r="8" fill="#e8604c"/>
+<path d="M710.6 707.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="730.2" y="713.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<text x="752.5" y="732.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a4271b" text-anchor="middle">Proofpoint</text>
+<rect x="835.0" y="691.0" width="145.0" height="50.0" rx="10" fill="#ffe5df" stroke="#f5a597" stroke-width="1"/>
+<circle cx="869.2" cy="716.0" r="8" fill="#e8604c"/>
+<path d="M865.6 716.0 h7.2" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="885.2" y="722.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#a4271b" text-anchor="start">classical</text>
+<rect x="990.0" y="691.0" width="145.0" height="50.0" rx="10" fill="#eef1f4" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="1046.7" cy="716.0" r="7.2" fill="none" stroke="#afb8c1" stroke-width="1.6"/>
+<path d="M1043.5 716.0 h6.4" stroke="#57606a" stroke-width="2" stroke-linecap="round"/>
+<text x="1062.7" y="722.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#57606a" text-anchor="start">n/a</text>
+<line x1="60" y1="778.0" x2="1140" y2="778.0" stroke="#d8dee4"/>
+<text x="60.0" y="810.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Exact hostnames tested; scans on 2026-12-03 from two vantage points; classical key exchange is not known to be broken.</text>
+</svg>

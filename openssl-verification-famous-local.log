@@ -1,0 +1,521 @@
+=== secure.ssa.gov @ 137.200.40.10  [-groups X25519MLKEM768]  2026-12-03T16:05:54Z
+write:errno=54
+(exit 1)
+--- secure.ssa.gov @ 137.200.40.10  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:05:56Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: jurisdictionC=US, businessCategory=Government Entity, serialNumber=1946-07-16, C=US, ST=Maryland, L=Baltimore, O=Social Security Administration, CN=www.ssa.gov
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+(exit 0)
+=== www.cyber.gc.ca @ 20.151.96.73  [-groups X25519MLKEM768]  2026-12-03T16:05:57Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.cyber.gc.ca @ 20.151.96.73  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:05:58Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: C=CA, ST=Ontario, O=Shared Services Canada, CN=cyber.gc.ca
+Hash used: SHA512
+Signature type: rsa_pkcs1_sha512
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: ECDH, prime256v1, 256 bits
+(exit 0)
+=== www.citi.com @ 69.192.33.66  [-groups X25519MLKEM768]  2026-12-03T16:06:00Z
+[output of this run removed before publication]
+--- www.citi.com @ 69.192.33.66  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:01Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=2154254, C=US, ST=New York, L=New York, O=Citigroup Inc., CN=www.citi.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== online.citi.com @ 23.45.138.178  [-groups X25519MLKEM768]  2026-12-03T16:06:02Z
+[output of this run removed before publication]
+--- online.citi.com @ 23.45.138.178  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:03Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=2154254, C=US, ST=New York, L=New York, O=Citigroup Inc., CN=online.citibank.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.morganstanley.com @ 23.192.167.209  [-groups X25519MLKEM768]  2026-12-03T16:06:05Z
+[output of this run removed before publication]
+--- www.morganstanley.com @ 23.192.167.209  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:06Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: C=US, ST=New York, O=Morgan Stanley, CN=www.morganstanley.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.icbc.com.cn @ 157.185.175.7  [-groups X25519MLKEM768]  2026-12-03T16:06:07Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.icbc.com.cn @ 157.185.175.7  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:08Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: C=CN, ST=Beijing, O=Industrial and Commercial Bank of China Limited, CN=www.icbc.com.cn
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== stripe.com @ 198.137.150.111  [-groups X25519MLKEM768]  2026-12-03T16:06:10Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- stripe.com @ 198.137.150.111  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:11Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=4675506, C=US, ST=California, L=South San Francisco, O=Stripe, LLC, CN=stripe.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== api.stripe.com @ 198.202.176.175  [-groups X25519MLKEM768]  2026-12-03T16:06:12Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- api.stripe.com @ 198.202.176.175  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:13Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=4675506, C=US, ST=California, L=South San Francisco, O=Stripe, LLC, CN=api.stripe.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== dashboard.stripe.com @ 198.202.176.111  [-groups X25519MLKEM768]  2026-12-03T16:06:15Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- dashboard.stripe.com @ 198.202.176.111  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:16Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=4675506, C=US, ST=California, L=South San Francisco, O=Stripe, LLC, CN=dashboard.stripe.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.wisekey.com @ 3.78.134.248  [-groups X25519MLKEM768]  2026-12-03T16:06:17Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.wisekey.com @ 3.78.134.248  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:19Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=CH, ST=Geneve, O=WISeKey SA, CN=wisekey.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.dwavequantum.com @ 162.159.140.127  [-groups X25519MLKEM768]  2026-12-03T16:06:21Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.dwavequantum.com @ 162.159.140.127  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:22Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-ECDSA-AES128-GCM-SHA256
+Peer certificate: CN=www.dwavequantum.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== falcon.crowdstrike.com @ 13.52.58.176  [-groups X25519MLKEM768]  2026-12-03T16:06:23Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- falcon.crowdstrike.com @ 13.52.58.176  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:24Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, O=CrowdStrike, Inc., CN=*.falcon.crowdstrike.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.fortinet.com @ 54.151.118.105  [-groups X25519MLKEM768]  2026-12-03T16:06:25Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.fortinet.com @ 54.151.118.105  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:26Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=Sunnyvale, O=Fortinet, Inc., CN=*.fortinet.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== tuta.com @ 185.205.69.12  [-groups X25519MLKEM768]  2026-12-03T16:06:28Z
+80D7A8F801000000:error:0A0003F2:SSL routines:ssl3_read_bytes:tls alert unexpected message:ssl/record/rec_layer_s3.c:910:SSL alert number 10
+(exit 1)
+--- tuta.com @ 185.205.69.12  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:29Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=tuta.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+(exit 0)
+=== app.tuta.com @ 185.205.69.10  [-groups X25519MLKEM768]  2026-12-03T16:06:31Z
+80D7A8F801000000:error:0A0003F2:SSL routines:ssl3_read_bytes:tls alert unexpected message:ssl/record/rec_layer_s3.c:910:SSL alert number 10
+(exit 1)
+--- app.tuta.com @ 185.205.69.10  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:32Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=app.tuta.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+(exit 0)
+=== acme-v02.api.letsencrypt.org @ 172.65.32.248  [-groups X25519MLKEM768]  2026-12-03T16:06:34Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- acme-v02.api.letsencrypt.org @ 172.65.32.248  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:35Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=acme-v02.api.letsencrypt.org
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== github.com @ 20.172.24.160  [-groups X25519MLKEM768]  2026-12-03T16:06:37Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- github.com @ 20.172.24.160  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:38Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=github.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== api.github.com @ 172.182.252.137  [-groups X25519MLKEM768]  2026-12-03T16:06:39Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- api.github.com @ 172.182.252.137  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:40Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=*.github.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== registry.npmjs.org @ 104.16.3.34  [-groups X25519MLKEM768]  2026-12-03T16:06:42Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- registry.npmjs.org @ 104.16.3.34  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:43Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-ECDSA-CHACHA20-POLY1305
+Peer certificate: CN=npmjs.org
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== registry-1.docker.io @ 50.17.203.142  [-groups X25519MLKEM768]  2026-12-03T16:06:44Z
+(exit 0)
+--- registry-1.docker.io @ 50.17.203.142  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:45Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=*.docker.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== slack.com @ 54.188.33.22  [-groups X25519MLKEM768]  2026-12-03T16:06:47Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- slack.com @ 54.188.33.22  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:48Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=slack.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== app.slack.com @ 52.89.90.67  [-groups X25519MLKEM768]  2026-12-03T16:06:49Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- app.slack.com @ 52.89.90.67  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:50Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=slack.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== login.salesforce.com @ 155.226.135.238  [-groups X25519MLKEM768]  2026-12-03T16:06:52Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- login.salesforce.com @ 155.226.135.238  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:53Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=San Francisco, O=Salesforce, Inc., CN=login.salesforce.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.netflix.com @ 207.45.72.1  [-groups X25519MLKEM768]  2026-12-03T16:06:54Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.netflix.com @ 207.45.72.1  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:55Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=California, L=Los Gatos, O=Netflix, CN=www.netflix.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.wikipedia.org @ 198.35.26.224  [-groups X25519MLKEM768]  2026-12-03T16:06:56Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.wikipedia.org @ 198.35.26.224  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:06:57Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=*.wikipedia.org
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+(exit 0)
+=== www.cigna.com @ 170.48.29.90  [-groups X25519MLKEM768]  2026-12-03T16:06:59Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.cigna.com @ 170.48.29.90  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:00Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-CHACHA20-POLY1305
+Peer certificate: C=US, ST=Connecticut, O=The Cigna Group, CN=www.cigna.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+(exit 0)
+=== signin.att.com @ 144.160.125.207  [-groups X25519MLKEM768]  2026-12-03T16:07:01Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- signin.att.com @ 144.160.125.207  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:03Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES256-GCM-SHA384
+Peer certificate: C=US, ST=Texas, L=Dallas, O=AT&T Services, Inc., CN=*.att.com
+Hash used: SHA256
+Signature type: rsa_pkcs1_sha256
+Verification: OK
+Supported Elliptic Curve Point Formats: uncompressed
+Peer Temp Key: ECDH, prime256v1, 256 bits
+(exit 0)
+=== www.rigetti.com @ 64.225.63.251  [-groups X25519MLKEM768]  2026-12-03T16:07:04Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+--- www.rigetti.com @ 64.225.63.251  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:05Z
+80D7A8F801000000:error:0A000410:SSL routines:ssl3_read_bytes:tls alert handshake failure:ssl/record/rec_layer_s3.c:910:SSL alert number 40
+(exit 1)
+=== www.nsa.gov @ 69.192.44.215  [-groups X25519MLKEM768]  2026-12-03T16:07:07Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.defense.gov
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- www.nsa.gov @ 69.192.44.215  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:08Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=www.defense.gov
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== www.cisa.gov @ 69.192.46.66  [-groups X25519MLKEM768]  2026-12-03T16:07:09Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=District of Columbia, L=Washington, O=United States Department of Homeland Security, CN=www.homelandsecurity.gov
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- www.cisa.gov @ 69.192.46.66  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:10Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=US, ST=District of Columbia, L=Washington, O=United States Department of Homeland Security, CN=www.homelandsecurity.gov
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== www.whitehouse.gov @ 192.0.66.51  [-groups X25519MLKEM768]  2026-12-03T16:07:11Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=whitehouse.gov
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- www.whitehouse.gov @ 192.0.66.51  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:13Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=whitehouse.gov
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== secure.chase.com @ 23.62.46.149  [-groups X25519MLKEM768]  2026-12-03T16:07:14Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=691011, C=US, ST=New York, L=New York, O=JPMorgan Chase & Co., CN=secure.chase.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- secure.chase.com @ 23.62.46.149  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:15Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: jurisdictionC=US, jurisdictionST=Delaware, businessCategory=Private Organization, serialNumber=691011, C=US, ST=New York, L=New York, O=JPMorgan Chase & Co., CN=secure.chase.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== my.1password.com @ 54.235.181.5  [-groups X25519MLKEM768]  2026-12-03T16:07:16Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=1password.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- my.1password.com @ 54.235.181.5  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:18Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=1password.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== www.sealsq.com @ 199.60.103.31  [-groups X25519MLKEM768]  2026-12-03T16:07:19Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=CH, ST=Geneve, O=WISeKey SA, CN=*.sealsq.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- www.sealsq.com @ 199.60.103.31  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:20Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=CH, ST=Geneve, O=WISeKey SA, CN=*.sealsq.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== login.okta.com @ 13.249.74.99  [-groups X25519MLKEM768]  2026-12-03T16:07:21Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=accounts.okta.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- login.okta.com @ 13.249.74.99  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:23Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=accounts.okta.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+=== pqshield.com @ 172.67.202.55  [-groups X25519MLKEM768]  2026-12-03T16:07:24Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=pqshield.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)
+--- pqshield.com @ 172.67.202.55  [-groups X25519MLKEM768:X25519:P-256]  2026-12-03T16:07:25Z
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=pqshield.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Negotiated TLS1.3 group: X25519MLKEM768
+(exit 0)

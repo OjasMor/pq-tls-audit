@@ -1,0 +1,3089 @@
+{
+  "_comment": "S&P 500 and Nasdaq-100 constituents (union, one row per company), homepage host only, port 443 only. Membership: Wikipedia 'List of S&P 500 companies' (revision 1384572480) and 'List of NASDAQ-100 companies' (revision 1381716526), retrieved 2026-12-03. Host: Wikidata P856 official website (hand-corrected where noted in index-constituents.json), www.<domain> where it resolves; all hosts confirmed to resolve on 2026-12-03 via dig (DNS only, no HTTP). Category = GICS sector. Ordered by market cap (companiesmarketcap.com CSV, 2026-12-03). Vylor (VYLR) not scanned: no structured domain source. FedEx Freight (FDXF) added from its own Wikidata item Q140041598.",
+  "hosts": [
+    {
+      "category": "Information Technology",
+      "name": "Apple Inc. (AAPL)",
+      "surface": "homepage",
+      "host": "www.apple.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Nvidia (NVDA)",
+      "surface": "homepage",
+      "host": "www.nvidia.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Alphabet Inc. (GOOGL/GOOG)",
+      "surface": "homepage",
+      "host": "www.abc.xyz"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Microsoft (MSFT)",
+      "surface": "homepage",
+      "host": "www.microsoft.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Amazon (AMZN)",
+      "surface": "homepage",
+      "host": "www.amazon.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "SpaceX (SPCX)",
+      "surface": "homepage",
+      "host": "www.spacex.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Tesla Inc. (TSLA)",
+      "surface": "homepage",
+      "host": "www.tesla.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Broadcom (AVGO)",
+      "surface": "homepage",
+      "host": "www.broadcom.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Meta Platforms (META)",
+      "surface": "homepage",
+      "host": "www.meta.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Lilly (Eli) (LLY)",
+      "surface": "homepage",
+      "host": "www.lilly.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Berkshire Hathaway (BRK.B)",
+      "surface": "homepage",
+      "host": "www.berkshirehathaway.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Walmart (WMT)",
+      "surface": "homepage",
+      "host": "www.walmart.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Micron Technology (MU)",
+      "surface": "homepage",
+      "host": "www.micron.com"
+    },
+    {
+      "category": "Financials",
+      "name": "JPMorgan Chase (JPM)",
+      "surface": "homepage",
+      "host": "www.jpmorganchase.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Advanced Micro Devices (AMD)",
+      "surface": "homepage",
+      "host": "www.amd.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Visa Inc. (V)",
+      "surface": "homepage",
+      "host": "www.visa.com"
+    },
+    {
+      "category": "Energy",
+      "name": "ExxonMobil (XOM)",
+      "surface": "homepage",
+      "host": "corporate.exxonmobil.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Johnson & Johnson (JNJ)",
+      "surface": "homepage",
+      "host": "www.jnj.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Mastercard (MA)",
+      "surface": "homepage",
+      "host": "www.mastercard.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "ASML Holding (ASML)",
+      "surface": "homepage",
+      "host": "www.asml.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "AbbVie (ABBV)",
+      "surface": "homepage",
+      "host": "www.abbvie.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Costco (COST)",
+      "surface": "homepage",
+      "host": "www.costco.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Palantir Technologies (PLTR)",
+      "surface": "homepage",
+      "host": "www.palantir.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Cisco (CSCO)",
+      "surface": "homepage",
+      "host": "www.cisco.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Chevron Corporation (CVX)",
+      "surface": "homepage",
+      "host": "www.chevron.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Coca-Cola Company (The) (KO)",
+      "surface": "homepage",
+      "host": "www.coca-colacompany.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Procter & Gamble (PG)",
+      "surface": "homepage",
+      "host": "www.pg.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Palo Alto Networks (PANW)",
+      "surface": "homepage",
+      "host": "www.paloaltonetworks.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Home Depot (The) (HD)",
+      "surface": "homepage",
+      "host": "www.homedepot.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "GE Aerospace (GE)",
+      "surface": "homepage",
+      "host": "www.geaerospace.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Merck & Co. (MRK)",
+      "surface": "homepage",
+      "host": "www.merck.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Oracle Corporation (ORCL)",
+      "surface": "homepage",
+      "host": "www.oracle.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Intel (INTC)",
+      "surface": "homepage",
+      "host": "www.intel.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Bank of America (BAC)",
+      "surface": "homepage",
+      "host": "www.bankofamerica.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "UnitedHealth Group (UNH)",
+      "surface": "homepage",
+      "host": "www.unitedhealthgroup.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Philip Morris International (PM)",
+      "surface": "homepage",
+      "host": "www.pmi.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "CrowdStrike (CRWD)",
+      "surface": "homepage",
+      "host": "www.crowdstrike.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "RTX Corporation (RTX)",
+      "surface": "homepage",
+      "host": "www.rtx.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Applied Materials (AMAT)",
+      "surface": "homepage",
+      "host": "www.appliedmaterials.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Caterpillar Inc. (CAT)",
+      "surface": "homepage",
+      "host": "www.caterpillar.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Morgan Stanley (MS)",
+      "surface": "homepage",
+      "host": "www.morganstanley.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Texas Instruments (TXN)",
+      "surface": "homepage",
+      "host": "www.ti.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Lam Research (LRCX)",
+      "surface": "homepage",
+      "host": "www.lamresearch.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Thermo Fisher Scientific (TMO)",
+      "surface": "homepage",
+      "host": "www.thermofisher.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "IBM (IBM)",
+      "surface": "homepage",
+      "host": "www.ibm.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Amgen (AMGN)",
+      "surface": "homepage",
+      "host": "www.amgen.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Arista Networks (ANET)",
+      "surface": "homepage",
+      "host": "www.arista.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Goldman Sachs (GS)",
+      "surface": "homepage",
+      "host": "www.goldmansachs.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Dell Technologies (DELL)",
+      "surface": "homepage",
+      "host": "www.dell.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Wells Fargo (WFC)",
+      "surface": "homepage",
+      "host": "www.wellsfargo.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Linde plc (LIN)",
+      "surface": "homepage",
+      "host": "www.linde.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Netflix (NFLX)",
+      "surface": "homepage",
+      "host": "www.netflix.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "GE Vernova (GEV)",
+      "surface": "homepage",
+      "host": "www.gevernova.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Walt Disney Company (The) (DIS)",
+      "surface": "homepage",
+      "host": "www.disney.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Gilead Sciences (GILD)",
+      "surface": "homepage",
+      "host": "www.gilead.com"
+    },
+    {
+      "category": "Financials",
+      "name": "American Express (AXP)",
+      "surface": "homepage",
+      "host": "www.americanexpress.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Amphenol (APH)",
+      "surface": "homepage",
+      "host": "www.amphenol.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "KLA Corporation (KLAC)",
+      "surface": "homepage",
+      "host": "www.kla.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Verizon (VZ)",
+      "surface": "homepage",
+      "host": "www.verizon.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Citigroup (C)",
+      "surface": "homepage",
+      "host": "www.citigroup.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "McDonald's (MCD)",
+      "surface": "homepage",
+      "host": "www.mcdonalds.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Arm Holdings (ARM)",
+      "surface": "homepage",
+      "host": "www.arm.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "PepsiCo (PEP)",
+      "surface": "homepage",
+      "host": "www.pepsico.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "NextEra Energy (NEE)",
+      "surface": "homepage",
+      "host": "www.nexteraenergy.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Shopify (SHOP)",
+      "surface": "homepage",
+      "host": "www.shopify.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Welltower (WELL)",
+      "surface": "homepage",
+      "host": "www.welltower.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Deere & Company (DE)",
+      "surface": "homepage",
+      "host": "www.deere.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "T-Mobile US (TMUS)",
+      "surface": "homepage",
+      "host": "www.t-mobile.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Union Pacific Corporation (UNP)",
+      "surface": "homepage",
+      "host": "www.up.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Qualcomm (QCOM)",
+      "surface": "homepage",
+      "host": "www.qualcomm.com"
+    },
+    {
+      "category": "Financials",
+      "name": "BlackRock (BLK)",
+      "surface": "homepage",
+      "host": "www.blackrock.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Abbott Laboratories (ABT)",
+      "surface": "homepage",
+      "host": "www.abbott.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Analog Devices (ADI)",
+      "surface": "homepage",
+      "host": "www.analog.com"
+    },
+    {
+      "category": "Energy",
+      "name": "ConocoPhillips (COP)",
+      "surface": "homepage",
+      "host": "www.conocophillips.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Danaher Corporation (DHR)",
+      "surface": "homepage",
+      "host": "www.danaher.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Pfizer (PFE)",
+      "surface": "homepage",
+      "host": "www.pfizer.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Charles Schwab Corporation (SCHW)",
+      "surface": "homepage",
+      "host": "www.schwab.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "AT&T (T)",
+      "surface": "homepage",
+      "host": "www.att.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Blackstone Inc. (BX)",
+      "surface": "homepage",
+      "host": "www.blackstone.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "TJX Companies (TJX)",
+      "surface": "homepage",
+      "host": "www.tjx.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Marvell Technology (MRVL)",
+      "surface": "homepage",
+      "host": "www.marvell.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Accenture (ACN)",
+      "surface": "homepage",
+      "host": "www.accenture.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Intuitive Surgical (ISRG)",
+      "surface": "homepage",
+      "host": "www.intuitive.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Salesforce (CRM)",
+      "surface": "homepage",
+      "host": "www.salesforce.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Lockheed Martin (LMT)",
+      "surface": "homepage",
+      "host": "www.lockheedmartin.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Chubb Limited (CB)",
+      "surface": "homepage",
+      "host": "www.chubb.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Eaton Corporation (ETN)",
+      "surface": "homepage",
+      "host": "www.eaton.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Seagate Technology (STX)",
+      "surface": "homepage",
+      "host": "www.seagate.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Boeing (BA)",
+      "surface": "homepage",
+      "host": "www.boeing.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Vertex Pharmaceuticals (VRTX)",
+      "surface": "homepage",
+      "host": "www.vrtx.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Lowe's (LOW)",
+      "surface": "homepage",
+      "host": "www.lowes.com"
+    },
+    {
+      "category": "Financials",
+      "name": "S&P Global (SPGI)",
+      "surface": "homepage",
+      "host": "www.spglobal.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Interactive Brokers (IBKR)",
+      "surface": "homepage",
+      "host": "www.interactivebrokers.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Progressive Corporation (PGR)",
+      "surface": "homepage",
+      "host": "www.progressive.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "AppLovin (APP)",
+      "surface": "homepage",
+      "host": "www.applovin.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Uber (UBER)",
+      "surface": "homepage",
+      "host": "www.uber.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Altria (MO)",
+      "surface": "homepage",
+      "host": "www.altria.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Bristol Myers Squibb (BMY)",
+      "surface": "homepage",
+      "host": "www.bms.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Western Digital (WDC)",
+      "surface": "homepage",
+      "host": "www.westerndigital.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Starbucks (SBUX)",
+      "surface": "homepage",
+      "host": "www.starbucks.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Fortinet (FTNT)",
+      "surface": "homepage",
+      "host": "www.fortinet.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Automatic Data Processing (ADP)",
+      "surface": "homepage",
+      "host": "www.adp.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Prologis (PLD)",
+      "surface": "homepage",
+      "host": "www.prologis.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "McKesson (MCK)",
+      "surface": "homepage",
+      "host": "www.mckesson.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Parker Hannifin (PH)",
+      "surface": "homepage",
+      "host": "www.parker.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "PDD Holdings (PDD)",
+      "surface": "homepage",
+      "host": "www.pddholdings.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Medtronic (MDT)",
+      "surface": "homepage",
+      "host": "www.medtronic.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Stryker Corporation (SYK)",
+      "surface": "homepage",
+      "host": "www.stryker.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Newmont (NEM)",
+      "surface": "homepage",
+      "host": "www.newmont.com"
+    },
+    {
+      "category": "Financials",
+      "name": "CME Group (CME)",
+      "surface": "homepage",
+      "host": "www.cmegroup.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Sandisk (SNDK)",
+      "surface": "homepage",
+      "host": "www.sandisk.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Southern Company (SO)",
+      "surface": "homepage",
+      "host": "www.southerncompany.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Booking Holdings (BKNG)",
+      "surface": "homepage",
+      "host": "www.bookingholdings.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Marriott International (MAR)",
+      "surface": "homepage",
+      "host": "www.marriott.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Airbnb (ABNB)",
+      "surface": "homepage",
+      "host": "www.airbnb.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "CVS Health (CVS)",
+      "surface": "homepage",
+      "host": "www.cvshealth.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Capital One (COF)",
+      "surface": "homepage",
+      "host": "www.capitalone.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Quanta Services (PWR)",
+      "surface": "homepage",
+      "host": "www.quantaservices.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Corning Inc. (GLW)",
+      "surface": "homepage",
+      "host": "www.corning.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Marathon Petroleum (MPC)",
+      "surface": "homepage",
+      "host": "www.marathonpetroleum.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Regeneron Pharmaceuticals (REGN)",
+      "surface": "homepage",
+      "host": "www.regeneron.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Duke Energy (DUK)",
+      "surface": "homepage",
+      "host": "www.duke-energy.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Equinix (EQIX)",
+      "surface": "homepage",
+      "host": "www.equinix.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "General Dynamics (GD)",
+      "surface": "homepage",
+      "host": "www.gd.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "United Parcel Service (UPS)",
+      "surface": "homepage",
+      "host": "www.ups.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Marsh McLennan (MRSH)",
+      "surface": "homepage",
+      "host": "www.marsh.com"
+    },
+    {
+      "category": "Financials",
+      "name": "BNY Mellon (BNY)",
+      "surface": "homepage",
+      "host": "www.bny.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Valero Energy (VLO)",
+      "surface": "homepage",
+      "host": "www.valero.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Intercontinental Exchange (ICE)",
+      "surface": "homepage",
+      "host": "www.ice.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Phillips 66 (PSX)",
+      "surface": "homepage",
+      "host": "www.phillips66.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "3M (MMM)",
+      "surface": "homepage",
+      "host": "www.3m.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "CSX Corporation (CSX)",
+      "surface": "homepage",
+      "host": "www.csx.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Waste Management (WM)",
+      "surface": "homepage",
+      "host": "www.wm.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Trane Technologies (TT)",
+      "surface": "homepage",
+      "host": "www.tranetechnologies.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Waters Corporation (WAT)",
+      "surface": "homepage",
+      "host": "www.waters.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Moderna (MRNA)",
+      "surface": "homepage",
+      "host": "www.modernatx.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "HCA Healthcare (HCA)",
+      "surface": "homepage",
+      "host": "www.hcahealthcare.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Constellation Energy (CEG)",
+      "surface": "homepage",
+      "host": "www.constellationenergy.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Emerson Electric (EMR)",
+      "surface": "homepage",
+      "host": "www.emerson.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Williams Companies (WMB)",
+      "surface": "homepage",
+      "host": "www.williams.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Motorola Solutions (MSI)",
+      "surface": "homepage",
+      "host": "www.motorolasolutions.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Howmet Aerospace (HWM)",
+      "surface": "homepage",
+      "host": "www.howmet.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Johnson Controls (JCI)",
+      "surface": "homepage",
+      "host": "www.johnsoncontrols.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "ServiceNow (NOW)",
+      "surface": "homepage",
+      "host": "www.servicenow.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Royal Caribbean Group (RCL)",
+      "surface": "homepage",
+      "host": "www.royalcaribbeangroup.com"
+    },
+    {
+      "category": "Financials",
+      "name": "U.S. Bancorp (USB)",
+      "surface": "homepage",
+      "host": "www.usbank.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Comcast (CMCSA)",
+      "surface": "homepage",
+      "host": "corporate.comcast.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Ecolab (ECL)",
+      "surface": "homepage",
+      "host": "www.ecolab.com"
+    },
+    {
+      "category": "Financials",
+      "name": "KKR & Co. (KKR)",
+      "surface": "homepage",
+      "host": "www.kkr.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Simon Property Group (SPG)",
+      "surface": "homepage",
+      "host": "www.simon.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Sherwin-Williams (SHW)",
+      "surface": "homepage",
+      "host": "www.sherwin-williams.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Cintas (CTAS)",
+      "surface": "homepage",
+      "host": "www.cintas.com"
+    },
+    {
+      "category": "Financials",
+      "name": "PNC Financial Services (PNC)",
+      "surface": "homepage",
+      "host": "www.pnc.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Monster Beverage (MNST)",
+      "surface": "homepage",
+      "host": "www.monsterbevcorp.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Cadence Design Systems (CDNS)",
+      "surface": "homepage",
+      "host": "www.cadence.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Adobe Inc. (ADBE)",
+      "surface": "homepage",
+      "host": "www.adobe.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "American Tower (AMT)",
+      "surface": "homepage",
+      "host": "www.americantower.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Mondelez International (MDLZ)",
+      "surface": "homepage",
+      "host": "www.mondelezinternational.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Moody's Corporation (MCO)",
+      "surface": "homepage",
+      "host": "www.moodys.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Hilton Worldwide (HLT)",
+      "surface": "homepage",
+      "host": "www.hilton.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Synopsys (SNPS)",
+      "surface": "homepage",
+      "host": "www.synopsys.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Travelers Companies (The) (TRV)",
+      "surface": "homepage",
+      "host": "www.travelers.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Northrop Grumman (NOC)",
+      "surface": "homepage",
+      "host": "www.northropgrumman.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Elevance Health (ELV)",
+      "surface": "homepage",
+      "host": "www.elevancehealth.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Vertiv (VRT)",
+      "surface": "homepage",
+      "host": "www.vertiv.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Illinois Tool Works (ITW)",
+      "surface": "homepage",
+      "host": "www.itw.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Target Corporation (TGT)",
+      "surface": "homepage",
+      "host": "www.target.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Carvana (CVNA)",
+      "surface": "homepage",
+      "host": "www.carvana.com"
+    },
+    {
+      "category": "Energy",
+      "name": "EOG Resources (EOG)",
+      "surface": "homepage",
+      "host": "www.eogresources.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Freeport-McMoRan (FCX)",
+      "surface": "homepage",
+      "host": "www.fcx.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Colgate-Palmolive (CL)",
+      "surface": "homepage",
+      "host": "www.colgatepalmolive.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Norfolk Southern (NSC)",
+      "surface": "homepage",
+      "host": "www.norfolksouthern.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "DoorDash (DASH)",
+      "surface": "homepage",
+      "host": "www.doordash.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Mercado Libre (MELI)",
+      "surface": "homepage",
+      "host": "www.mercadolibre.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "FedEx (FDX)",
+      "surface": "homepage",
+      "host": "www.fedex.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Republic Services (RSG)",
+      "surface": "homepage",
+      "host": "www.republicservices.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Honeywell Technologies (HON)",
+      "surface": "homepage",
+      "host": "www.honeywell.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Kinder Morgan (KMI)",
+      "surface": "homepage",
+      "host": "www.kindermorgan.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "O'Reilly Automotive (ORLY)",
+      "surface": "homepage",
+      "host": "www.oreillyauto.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Arthur J. Gallagher & Co. (AJG)",
+      "surface": "homepage",
+      "host": "www.ajg.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Apollo Global Management (APO)",
+      "surface": "homepage",
+      "host": "www.apollo.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "United Rentals (URI)",
+      "surface": "homepage",
+      "host": "www.unitedrentals.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Schlumberger (SLB)",
+      "surface": "homepage",
+      "host": "www.slb.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Air Products (APD)",
+      "surface": "homepage",
+      "host": "www.airproducts.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "NXP Semiconductors (NXPI)",
+      "surface": "homepage",
+      "host": "www.nxp.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "American Electric Power (AEP)",
+      "surface": "homepage",
+      "host": "www.aep.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Datadog (DDOG)",
+      "surface": "homepage",
+      "host": "www.datadoghq.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Monolithic Power Systems (MPWR)",
+      "surface": "homepage",
+      "host": "www.monolithicpower.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Aon plc (AON)",
+      "surface": "homepage",
+      "host": "www.aon.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Cigna (CI)",
+      "surface": "homepage",
+      "host": "www.thecignagroup.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Intuit (INTU)",
+      "surface": "homepage",
+      "host": "www.intuit.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Bloom Energy (BE)",
+      "surface": "homepage",
+      "host": "www.bloomenergy.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "W. W. Grainger (GWW)",
+      "surface": "homepage",
+      "host": "www.grainger.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "General Motors (GM)",
+      "surface": "homepage",
+      "host": "www.gm.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Cencora (COR)",
+      "surface": "homepage",
+      "host": "www.cencora.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Kimberly-Clark (KMB)",
+      "surface": "homepage",
+      "host": "www.kimberly-clark.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Robinhood Markets (HOOD)",
+      "surface": "homepage",
+      "host": "www.robinhood.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Targa Resources (TRGP)",
+      "surface": "homepage",
+      "host": "www.targaresources.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Ross Stores (ROST)",
+      "surface": "homepage",
+      "host": "www.rossstores.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Digital Realty (DLR)",
+      "surface": "homepage",
+      "host": "www.digitalrealty.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "TransDigm Group (TDG)",
+      "surface": "homepage",
+      "host": "www.transdigm.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Allstate (ALL)",
+      "surface": "homepage",
+      "host": "www.allstate.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Hewlett Packard Enterprise (HPE)",
+      "surface": "homepage",
+      "host": "www.hpe.com"
+    },
+    {
+      "category": "Materials",
+      "name": "CRH plc (CRH)",
+      "surface": "homepage",
+      "host": "www.crh.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Cummins (CMI)",
+      "surface": "homepage",
+      "host": "www.cummins.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Boston Scientific (BSX)",
+      "surface": "homepage",
+      "host": "www.bostonscientific.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "TE Connectivity (TEL)",
+      "surface": "homepage",
+      "host": "www.te.com"
+    },
+    {
+      "category": "Financials",
+      "name": "MetLife (MET)",
+      "surface": "homepage",
+      "host": "www.metlife.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Nasdaq Inc. (NDAQ)",
+      "surface": "homepage",
+      "host": "www.nasdaq.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Public Storage (PSA)",
+      "surface": "homepage",
+      "host": "www.publicstorage.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Cardinal Health (CAH)",
+      "surface": "homepage",
+      "host": "www.cardinalhealth.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Fastenal (FAST)",
+      "surface": "homepage",
+      "host": "www.fastenal.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Dominion Energy (D)",
+      "surface": "homepage",
+      "host": "www.dominionenergy.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Aflac (AFL)",
+      "surface": "homepage",
+      "host": "www.aflac.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Edwards Lifesciences (EW)",
+      "surface": "homepage",
+      "host": "www.edwards.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Paccar (PCAR)",
+      "surface": "homepage",
+      "host": "www.paccar.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Nucor (NUE)",
+      "surface": "homepage",
+      "host": "www.nucor.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Becton Dickinson (BDX)",
+      "surface": "homepage",
+      "host": "www.bd.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Oneok (OKE)",
+      "surface": "homepage",
+      "host": "www.oneok.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Lumentum (LITE)",
+      "surface": "homepage",
+      "host": "www.lumentum.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Realty Income (O)",
+      "surface": "homepage",
+      "host": "www.realtyincome.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Ametek (AME)",
+      "surface": "homepage",
+      "host": "www.ametek.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Garmin (GRMN)",
+      "surface": "homepage",
+      "host": "www.garmin.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Idexx Laboratories (IDXX)",
+      "surface": "homepage",
+      "host": "www.idexx.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Truist Financial (TFC)",
+      "surface": "homepage",
+      "host": "www.truist.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Occidental Petroleum (OXY)",
+      "surface": "homepage",
+      "host": "www.oxy.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Delta Air Lines (DAL)",
+      "surface": "homepage",
+      "host": "www.delta.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Coherent Corp. (COHR)",
+      "surface": "homepage",
+      "host": "www.coherent.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Honeywell Aerospace (HONA)",
+      "surface": "homepage",
+      "host": "www.honeywellaerospace.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Sempra (SRE)",
+      "surface": "homepage",
+      "host": "www.sempra.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Entergy (ETR)",
+      "surface": "homepage",
+      "host": "www.entergy.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Nike Inc. (NKE)",
+      "surface": "homepage",
+      "host": "www.nike.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Xcel Energy (XEL)",
+      "surface": "homepage",
+      "host": "www.xcelenergy.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Keysight Technologies (KEYS)",
+      "surface": "homepage",
+      "host": "www.keysight.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Coca-Cola Europacific Partners (CCEP)",
+      "surface": "homepage",
+      "host": "www.cocacolaep.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Humana (HUM)",
+      "surface": "homepage",
+      "host": "www.humana.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Diamondback Energy (FANG)",
+      "surface": "homepage",
+      "host": "www.diamondbackenergy.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Agilent Technologies (A)",
+      "surface": "homepage",
+      "host": "www.agilent.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Wabtec (WAB)",
+      "surface": "homepage",
+      "host": "www.wabteccorp.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "AutoZone (AZO)",
+      "surface": "homepage",
+      "host": "www.autozone.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Devon Energy (DVN)",
+      "surface": "homepage",
+      "host": "www.devonenergy.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "L3Harris (LHX)",
+      "surface": "homepage",
+      "host": "www.l3harris.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Ferguson Enterprises (FERG)",
+      "surface": "homepage",
+      "host": "www.ferguson.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Vivmark Residential (VMRK)",
+      "surface": "homepage",
+      "host": "www.vivmarkresidential.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Keurig Dr Pepper (KDP)",
+      "surface": "homepage",
+      "host": "www.keurigdrpepper.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Autodesk (ADSK)",
+      "surface": "homepage",
+      "host": "www.autodesk.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Baker Hughes (BKR)",
+      "surface": "homepage",
+      "host": "www.bakerhughes.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Chipotle Mexican Grill (CMG)",
+      "surface": "homepage",
+      "host": "www.chipotle.com"
+    },
+    {
+      "category": "Financials",
+      "name": "PayPal (PYPL)",
+      "surface": "homepage",
+      "host": "www.paypal.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Exelon (EXC)",
+      "surface": "homepage",
+      "host": "www.exeloncorp.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Roper Technologies (ROP)",
+      "surface": "homepage",
+      "host": "www.ropertech.com"
+    },
+    {
+      "category": "Financials",
+      "name": "MSCI (MSCI)",
+      "surface": "homepage",
+      "host": "www.msci.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Ventas (VTR)",
+      "surface": "homepage",
+      "host": "www.ventasreit.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "eBay Inc. (EBAY)",
+      "surface": "homepage",
+      "host": "www.ebay.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Block Inc. (XYZ)",
+      "surface": "homepage",
+      "host": "www.block.xyz"
+    },
+    {
+      "category": "Industrials",
+      "name": "Thomson Reuters (TRI)",
+      "surface": "homepage",
+      "host": "www.thomsonreuters.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Vistra Corp (VST)",
+      "surface": "homepage",
+      "host": "www.vistracorp.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Carrier Global (CARR)",
+      "surface": "homepage",
+      "host": "www.carrier.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Ares Management (ARES)",
+      "surface": "homepage",
+      "host": "www.aresmgmt.com"
+    },
+    {
+      "category": "Financials",
+      "name": "State Street Corporation (STT)",
+      "surface": "homepage",
+      "host": "www.statestreet.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Fifth Third Bancorp (FITB)",
+      "surface": "homepage",
+      "host": "www.53.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Live Nation Entertainment (LYV)",
+      "surface": "homepage",
+      "host": "www.livenationentertainment.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Rockwell Automation (ROK)",
+      "surface": "homepage",
+      "host": "www.rockwellautomation.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Ford Motor Company (F)",
+      "surface": "homepage",
+      "host": "www.ford.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Biogen (BIIB)",
+      "surface": "homepage",
+      "host": "www.biogen.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Comfort Systems USA (FIX)",
+      "surface": "homepage",
+      "host": "www.comfortsystemsusa.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Consolidated Edison (ED)",
+      "surface": "homepage",
+      "host": "www.coned.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Yum! Brands (YUM)",
+      "surface": "homepage",
+      "host": "www.yum.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "IQVIA (IQV)",
+      "surface": "homepage",
+      "host": "www.iqvia.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Veeva Systems (VEEV)",
+      "surface": "homepage",
+      "host": "www.veeva.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Ameriprise Financial (AMP)",
+      "surface": "homepage",
+      "host": "www.ameriprise.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Take-Two Interactive (TTWO)",
+      "surface": "homepage",
+      "host": "www.take2games.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Ciena (CIEN)",
+      "surface": "homepage",
+      "host": "www.ciena.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Estée Lauder Companies (The) (EL)",
+      "surface": "homepage",
+      "host": "www.elcompanies.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Okta Inc. (OKTA)",
+      "surface": "homepage",
+      "host": "www.okta.com"
+    },
+    {
+      "category": "Financials",
+      "name": "American International Group (AIG)",
+      "surface": "homepage",
+      "host": "www.aig.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Rocket Lab (RKLB)",
+      "surface": "homepage",
+      "host": "www.rocketlabcorp.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Paychex (PAYX)",
+      "surface": "homepage",
+      "host": "www.paychex.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Prudential Financial (PRU)",
+      "surface": "homepage",
+      "host": "www.prudential.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Sysco (SYY)",
+      "surface": "homepage",
+      "host": "www.sysco.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Teradyne (TER)",
+      "surface": "homepage",
+      "host": "www.teradyne.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Kroger (KR)",
+      "surface": "homepage",
+      "host": "www.kroger.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Workday Inc. (WDAY)",
+      "surface": "homepage",
+      "host": "www.workday.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Everpure (P)",
+      "surface": "homepage",
+      "host": "www.everpuredata.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Carnival Corporation (CCL)",
+      "surface": "homepage",
+      "host": "www.carnivalcorp.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Martin Marietta Materials (MLM)",
+      "surface": "homepage",
+      "host": "www.martinmarietta.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "D. R. Horton (DHI)",
+      "surface": "homepage",
+      "host": "www.drhorton.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "WEC Energy Group (WEC)",
+      "surface": "homepage",
+      "host": "www.wecenergygroup.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Cboe Global Markets (CBOE)",
+      "surface": "homepage",
+      "host": "www.cboe.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "CBRE Group (CBRE)",
+      "surface": "homepage",
+      "host": "www.cbre.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Astera Labs (ALAB)",
+      "surface": "homepage",
+      "host": "www.asteralabs.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Public Service Enterprise Group (PEG)",
+      "surface": "homepage",
+      "host": "www.pseg.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "TKO Group Holdings (TKO)",
+      "surface": "homepage",
+      "host": "www.tkogrp.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Old Dominion (ODFL)",
+      "surface": "homepage",
+      "host": "www.odfl.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "GE HealthCare (GEHC)",
+      "surface": "homepage",
+      "host": "www.gehealthcare.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Vulcan Materials Company (VMC)",
+      "surface": "homepage",
+      "host": "www.vulcanmaterials.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Microchip Technology (MCHP)",
+      "surface": "homepage",
+      "host": "www.microchip.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Hartford (The) (HIG)",
+      "surface": "homepage",
+      "host": "www.thehartford.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Crown Castle (CCI)",
+      "surface": "homepage",
+      "host": "www.crowncastle.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "United Airlines Holdings (UAL)",
+      "surface": "homepage",
+      "host": "www.united.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Hershey Company (The) (HSY)",
+      "surface": "homepage",
+      "host": "www.thehersheycompany.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Extra Space Storage (EXR)",
+      "surface": "homepage",
+      "host": "www.extraspace.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "NetApp (NTAP)",
+      "surface": "homepage",
+      "host": "www.netapp.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Ingersoll Rand (IR)",
+      "surface": "homepage",
+      "host": "www.irco.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Mettler Toledo (MTD)",
+      "surface": "homepage",
+      "host": "www.mt.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Arch Capital Group (ACGL)",
+      "surface": "homepage",
+      "host": "www.archgroup.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Illumina Inc. (ILMN)",
+      "surface": "homepage",
+      "host": "www.illumina.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Nebius Group (NBIS)",
+      "surface": "homepage",
+      "host": "www.nebius.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "ResMed (RMD)",
+      "surface": "homepage",
+      "host": "www.resmed.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Willis Towers Watson (WTW)",
+      "surface": "homepage",
+      "host": "www.wtwco.com"
+    },
+    {
+      "category": "Energy",
+      "name": "EQT Corporation (EQT)",
+      "surface": "homepage",
+      "host": "www.eqt.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Iron Mountain (IRM)",
+      "surface": "homepage",
+      "host": "www.ironmountain.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "PG&E Corporation (PCG)",
+      "surface": "homepage",
+      "host": "www.pgecorp.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Centene Corporation (CNC)",
+      "surface": "homepage",
+      "host": "www.centene.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Archer Daniels Midland (ADM)",
+      "surface": "homepage",
+      "host": "www.adm.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Steel Dynamics (STLD)",
+      "surface": "homepage",
+      "host": "www.steeldynamics.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Teledyne Technologies (TDY)",
+      "surface": "homepage",
+      "host": "www.teledyne.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Ameren (AEE)",
+      "surface": "homepage",
+      "host": "www.ameren.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "MicroStrategy (MSTR)",
+      "surface": "homepage",
+      "host": "www.strategy.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Zoetis (ZTS)",
+      "surface": "homepage",
+      "host": "www.zoetis.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Northern Trust (NTRS)",
+      "surface": "homepage",
+      "host": "www.northerntrust.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "CoreWeave (CRWV)",
+      "surface": "homepage",
+      "host": "www.coreweave.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Raymond James Financial (RJF)",
+      "surface": "homepage",
+      "host": "www.raymondjames.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Emcor (EME)",
+      "surface": "homepage",
+      "host": "www.emcorgroup.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Labcorp (LH)",
+      "surface": "homepage",
+      "host": "www.labcorp.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Flex Ltd. (FLEX)",
+      "surface": "homepage",
+      "host": "www.flex.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "American Water Works (AWK)",
+      "surface": "homepage",
+      "host": "www.amwater.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Twilio (TWLO)",
+      "surface": "homepage",
+      "host": "www.twilio.com"
+    },
+    {
+      "category": "Financials",
+      "name": "M&T Bank (MTB)",
+      "surface": "homepage",
+      "host": "www.mtb.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Corpay (CPAY)",
+      "surface": "homepage",
+      "host": "www.corpay.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Otis Worldwide (OTIS)",
+      "surface": "homepage",
+      "host": "www.otis.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Kraft Heinz (KHC)",
+      "surface": "homepage",
+      "host": "www.kraftheinzcompany.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Verisign (VRSN)",
+      "surface": "homepage",
+      "host": "www.verisign.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Expedia Group (EXPE)",
+      "surface": "homepage",
+      "host": "www.expediagroup.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Quest Diagnostics (DGX)",
+      "surface": "homepage",
+      "host": "www.questdiagnostics.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Fiserv (FISV)",
+      "surface": "homepage",
+      "host": "www.fiserv.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Atmos Energy (ATO)",
+      "surface": "homepage",
+      "host": "www.atmosenergy.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Dollar General (DG)",
+      "surface": "homepage",
+      "host": "www.dollargeneral.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Huntington Bancshares (HBAN)",
+      "surface": "homepage",
+      "host": "www.huntington.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Cognizant (CTSH)",
+      "surface": "homepage",
+      "host": "www.cognizant.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Veralto (VLTO)",
+      "surface": "homepage",
+      "host": "www.veralto.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "DTE Energy (DTE)",
+      "surface": "homepage",
+      "host": "www.dteenergy.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "HP Inc. (HPQ)",
+      "surface": "homepage",
+      "host": "www.hp.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Cincinnati Financial (CINF)",
+      "surface": "homepage",
+      "host": "www.cinfin.com"
+    },
+    {
+      "category": "Financials",
+      "name": "W. R. Berkley Corporation (WRB)",
+      "surface": "homepage",
+      "host": "www.berkley.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Axon Enterprise (AXON)",
+      "surface": "homepage",
+      "host": "www.axon.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Dover Corporation (DOV)",
+      "surface": "homepage",
+      "host": "www.dovercorporation.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "EchoStar (ECHO)",
+      "surface": "homepage",
+      "host": "www.echostar.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "ON Semiconductor (ON)",
+      "surface": "homepage",
+      "host": "www.onsemi.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Ulta Beauty (ULTA)",
+      "surface": "homepage",
+      "host": "www.ulta.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "FirstEnergy (FE)",
+      "surface": "homepage",
+      "host": "www.firstenergycorp.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Dexcom (DXCM)",
+      "surface": "homepage",
+      "host": "www.dexcom.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "CenterPoint Energy (CNP)",
+      "surface": "homepage",
+      "host": "www.centerpointenergy.com"
+    },
+    {
+      "category": "Materials",
+      "name": "PPG Industries (PPG)",
+      "surface": "homepage",
+      "host": "www.ppg.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Darden Restaurants (DRI)",
+      "surface": "homepage",
+      "host": "www.darden.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Dollar Tree (DLTR)",
+      "surface": "homepage",
+      "host": "www.dollartree.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Eversource Energy (ES)",
+      "surface": "homepage",
+      "host": "www.eversource.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Jabil (JBL)",
+      "surface": "homepage",
+      "host": "www.jabil.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Expeditors International (EXPD)",
+      "surface": "homepage",
+      "host": "www.expeditors.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Charter Communications (CHTR)",
+      "surface": "homepage",
+      "host": "corporate.charter.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "PPL Corporation (PPL)",
+      "surface": "homepage",
+      "host": "www.pplweb.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Church & Dwight (CHD)",
+      "surface": "homepage",
+      "host": "www.churchdwight.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Coinbase (COIN)",
+      "surface": "homepage",
+      "host": "www.coinbase.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Vici Properties (VICI)",
+      "surface": "homepage",
+      "host": "www.viciproperties.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Halliburton (HAL)",
+      "surface": "homepage",
+      "host": "www.halliburton.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Copart (CPRT)",
+      "surface": "homepage",
+      "host": "www.copart.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Casey's (CASY)",
+      "surface": "homepage",
+      "host": "www.caseys.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Tapestry Inc. (TPR)",
+      "surface": "homepage",
+      "host": "www.tapestry.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Verisk Analytics (VRSK)",
+      "surface": "homepage",
+      "host": "www.verisk.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Fox Corporation (FOXA/FOX)",
+      "surface": "homepage",
+      "host": "www.foxcorporation.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "West Pharmaceutical Services (WST)",
+      "surface": "homepage",
+      "host": "www.westpharma.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Qnity Electronics (Q)",
+      "surface": "homepage",
+      "host": "www.qnityelectronics.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Citizens Financial Group (CFG)",
+      "surface": "homepage",
+      "host": "www.citizensbank.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Omnicom Group (OMC)",
+      "surface": "homepage",
+      "host": "www.omc.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Global Payments (GPN)",
+      "surface": "homepage",
+      "host": "www.globalpayments.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Brown & Brown (BRO)",
+      "surface": "homepage",
+      "host": "www.bbinsurance.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Edison International (EIX)",
+      "surface": "homepage",
+      "host": "www.edison.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Steris (STE)",
+      "surface": "homepage",
+      "host": "www.steris.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Constellation Brands (STZ)",
+      "surface": "homepage",
+      "host": "www.cbrands.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Hubbell Incorporated (HUBB)",
+      "surface": "homepage",
+      "host": "www.hubbell.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Incyte (INCY)",
+      "surface": "homepage",
+      "host": "www.incyte.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Ralph Lauren Corporation (RL)",
+      "surface": "homepage",
+      "host": "www.ralphlauren.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Alnylam Pharmaceuticals (ALNY)",
+      "surface": "homepage",
+      "host": "www.alnylam.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "PulteGroup (PHM)",
+      "surface": "homepage",
+      "host": "www.pultegroupinc.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Principal Financial Group (PFG)",
+      "surface": "homepage",
+      "host": "www.principal.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Southwest Airlines (LUV)",
+      "surface": "homepage",
+      "host": "www.southwest.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Viatris (VTRS)",
+      "surface": "homepage",
+      "host": "www.viatris.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "CDW Corporation (CDW)",
+      "surface": "homepage",
+      "host": "www.cdw.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Xylem Inc. (XYL)",
+      "surface": "homepage",
+      "host": "www.xylem.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Regions Financial Corporation (RF)",
+      "surface": "homepage",
+      "host": "www.regions.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Williams-Sonoma Inc. (WSM)",
+      "surface": "homepage",
+      "host": "www.williams-sonomainc.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "F5 Inc. (FFIV)",
+      "surface": "homepage",
+      "host": "www.f5.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "NRG Energy (NRG)",
+      "surface": "homepage",
+      "host": "www.nrg.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "J.B. Hunt (JBHT)",
+      "surface": "homepage",
+      "host": "www.jbhunt.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "CMS Energy (CMS)",
+      "surface": "homepage",
+      "host": "www.cmsenergy.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Las Vegas Sands (LVS)",
+      "surface": "homepage",
+      "host": "www.sands.com"
+    },
+    {
+      "category": "Financials",
+      "name": "T. Rowe Price (TROW)",
+      "surface": "homepage",
+      "host": "www.troweprice.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Best Buy (BBY)",
+      "surface": "homepage",
+      "host": "www.bestbuy.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Packaging Corporation of America (PKG)",
+      "surface": "homepage",
+      "host": "www.packagingcorp.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Smurfit Westrock (SW)",
+      "surface": "homepage",
+      "host": "www.smurfitwestrock.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Loews Corporation (L)",
+      "surface": "homepage",
+      "host": "www.loews.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "NiSource (NI)",
+      "surface": "homepage",
+      "host": "www.nisource.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "PTC Inc. (PTC)",
+      "surface": "homepage",
+      "host": "www.ptc.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Tyson Foods (TSN)",
+      "surface": "homepage",
+      "host": "www.tysonfoods.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Dow Inc. (DOW)",
+      "surface": "homepage",
+      "host": "www.dow.com"
+    },
+    {
+      "category": "Materials",
+      "name": "International Flavors & Fragrances (IFF)",
+      "surface": "homepage",
+      "host": "www.iff.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "DuPont (DD)",
+      "surface": "homepage",
+      "host": "www.dupont.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Synchrony Financial (SYF)",
+      "surface": "homepage",
+      "host": "www.synchrony.com"
+    },
+    {
+      "category": "Financials",
+      "name": "KeyCorp (KEY)",
+      "surface": "homepage",
+      "host": "www.key.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Evergy (EVRG)",
+      "surface": "homepage",
+      "host": "www.evergy.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Amcor (AMCR)",
+      "surface": "homepage",
+      "host": "www.amcor.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Equifax (EFX)",
+      "surface": "homepage",
+      "host": "www.equifax.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Fortive (FTV)",
+      "surface": "homepage",
+      "host": "www.fortive.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Zimmer Biomet (ZBH)",
+      "surface": "homepage",
+      "host": "www.zimmerbiomet.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Broadridge Financial Solutions (BR)",
+      "surface": "homepage",
+      "host": "www.broadridge.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Expand Energy (EXE)",
+      "surface": "homepage",
+      "host": "www.expandenergy.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "FedEx Freight (FDXF)",
+      "surface": "homepage",
+      "host": "www.fedexfreight.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Tractor Supply (TSCO)",
+      "surface": "homepage",
+      "host": "www.tractorsupply.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Alliant Energy (LNT)",
+      "surface": "homepage",
+      "host": "www.alliantenergy.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Nordson Corporation (NDSN)",
+      "surface": "homepage",
+      "host": "www.nordson.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Skyworks Solutions (SWKS)",
+      "surface": "homepage",
+      "host": "www.skyworksinc.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Essex Property Trust (ESS)",
+      "surface": "homepage",
+      "host": "www.essexapartmenthomes.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Gen Digital (GEN)",
+      "surface": "homepage",
+      "host": "www.gendigital.com"
+    },
+    {
+      "category": "Energy",
+      "name": "Texas Pacific Land Corporation (TPL)",
+      "surface": "homepage",
+      "host": "www.texaspacific.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Lennar (LEN)",
+      "surface": "homepage",
+      "host": "www.lennar.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Reddit (RDDT)",
+      "surface": "homepage",
+      "host": "www.reddit.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "SBA Communications (SBAC)",
+      "surface": "homepage",
+      "host": "www.sbasite.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Snap-on (SNA)",
+      "surface": "homepage",
+      "host": "www.snapon.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Rollins Inc. (ROL)",
+      "surface": "homepage",
+      "host": "www.rollins.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Jacobs Solutions (J)",
+      "surface": "homepage",
+      "host": "www.jacobs.com"
+    },
+    {
+      "category": "Materials",
+      "name": "LyondellBasell (LYB)",
+      "surface": "homepage",
+      "host": "www.lyondellbasell.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Host Hotels & Resorts (HST)",
+      "surface": "homepage",
+      "host": "www.hosthotels.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Franklin Resources (BEN)",
+      "surface": "homepage",
+      "host": "www.franklintempleton.com"
+    },
+    {
+      "category": "Materials",
+      "name": "CF Industries (CF)",
+      "surface": "homepage",
+      "host": "www.cfindustries.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "IDEX Corporation (IEX)",
+      "surface": "homepage",
+      "host": "www.idexcorp.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "General Mills (GIS)",
+      "surface": "homepage",
+      "host": "www.generalmills.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Bunge Global (BG)",
+      "surface": "homepage",
+      "host": "www.bunge.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Revvity (RVTY)",
+      "surface": "homepage",
+      "host": "www.revvity.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Charles River Laboratories (CRL)",
+      "surface": "homepage",
+      "host": "www.criver.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Supermicro (SMCI)",
+      "surface": "homepage",
+      "host": "www.supermicro.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Ball Corporation (BALL)",
+      "surface": "homepage",
+      "host": "www.ball.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "C.H. Robinson (CHRW)",
+      "surface": "homepage",
+      "host": "www.chrobinson.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Leidos (LDOS)",
+      "surface": "homepage",
+      "host": "www.leidos.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Kimco Realty (KIM)",
+      "surface": "homepage",
+      "host": "www.kimcorealty.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Stanley Black & Decker (SWK)",
+      "surface": "homepage",
+      "host": "www.stanleyblackanddecker.com"
+    },
+    {
+      "category": "Materials",
+      "name": "International Paper (IP)",
+      "surface": "homepage",
+      "host": "www.internationalpaper.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Masco (MAS)",
+      "surface": "homepage",
+      "host": "www.masco.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Genuine Parts Company (GPC)",
+      "surface": "homepage",
+      "host": "www.genpt.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "First Solar (FSLR)",
+      "surface": "homepage",
+      "host": "www.firstsolar.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Tyler Technologies (TYL)",
+      "surface": "homepage",
+      "host": "www.tylertech.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Allegion (ALLE)",
+      "surface": "homepage",
+      "host": "www.allegion.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Invitation Homes (INVH)",
+      "surface": "homepage",
+      "host": "www.invitationhomes.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Hasbro (HAS)",
+      "surface": "homepage",
+      "host": "corporate.hasbro.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Zebra Technologies (ZBRA)",
+      "surface": "homepage",
+      "host": "www.zebra.com"
+    },
+    {
+      "category": "Energy",
+      "name": "APA Corporation (APA)",
+      "surface": "homepage",
+      "host": "www.apacorp.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "News Corp (NWSA/NWS)",
+      "surface": "homepage",
+      "host": "www.newscorp.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Everest Group (EG)",
+      "surface": "homepage",
+      "host": "www.everestglobal.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Assurant (AIZ)",
+      "surface": "homepage",
+      "host": "www.assurant.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Akamai Technologies (AKAM)",
+      "surface": "homepage",
+      "host": "www.akamai.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Healthpeak Properties (DOC)",
+      "surface": "homepage",
+      "host": "www.healthpeak.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "NVR Inc. (NVR)",
+      "surface": "homepage",
+      "host": "www.nvrinc.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Weyerhaeuser (WY)",
+      "surface": "homepage",
+      "host": "www.weyerhaeuser.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Solventum (SOLV)",
+      "surface": "homepage",
+      "host": "www.solventum.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Textron (TXT)",
+      "surface": "homepage",
+      "host": "www.textron.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Erie Indemnity (ERIE)",
+      "surface": "homepage",
+      "host": "www.erieinsurance.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Fair Isaac (FICO)",
+      "surface": "homepage",
+      "host": "www.fico.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "J.M. Smucker Company (The) (SJM)",
+      "surface": "homepage",
+      "host": "www.jmsmucker.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Avery Dennison (AVY)",
+      "surface": "homepage",
+      "host": "www.averydennison.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Generac (GNRC)",
+      "surface": "homepage",
+      "host": "www.generac.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Mid-America Apartment Communities (MAA)",
+      "surface": "homepage",
+      "host": "www.maac.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Regency Centers (REG)",
+      "surface": "homepage",
+      "host": "www.regencycenters.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Clorox (CLX)",
+      "surface": "homepage",
+      "host": "www.thecloroxcompany.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Fidelity National Information Services (FIS)",
+      "surface": "homepage",
+      "host": "www.fisglobal.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "UDR Inc. (UDR)",
+      "surface": "homepage",
+      "host": "www.udr.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Baxter International (BAX)",
+      "surface": "homepage",
+      "host": "www.baxter.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "CoStar Group (CSGP)",
+      "surface": "homepage",
+      "host": "www.costargroup.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Invesco (IVZ)",
+      "surface": "homepage",
+      "host": "www.invesco.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "McCormick & Company (MKC)",
+      "surface": "homepage",
+      "host": "www.mccormickcorporation.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Trimble Inc. (TRMB)",
+      "surface": "homepage",
+      "host": "www.trimble.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "Pinnacle West Capital (PNW)",
+      "surface": "homepage",
+      "host": "www.pinnaclewest.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Lennox International (LII)",
+      "surface": "homepage",
+      "host": "www.lennox.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Huntington Ingalls Industries (HII)",
+      "surface": "homepage",
+      "host": "www.hii.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "GoDaddy (GDDY)",
+      "surface": "homepage",
+      "host": "www.godaddy.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Lululemon Athletica (LULU)",
+      "surface": "homepage",
+      "host": "shop.lululemon.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Jack Henry & Associates (JKHY)",
+      "surface": "homepage",
+      "host": "www.jackhenry.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Domino's (DPZ)",
+      "surface": "homepage",
+      "host": "www.dominos.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Bio-Techne (TECH)",
+      "surface": "homepage",
+      "host": "www.bio-techne.com"
+    },
+    {
+      "category": "Financials",
+      "name": "Globe Life (GL)",
+      "surface": "homepage",
+      "host": "www.globelifeinsurance.com"
+    },
+    {
+      "category": "Information Technology",
+      "name": "Gartner (IT)",
+      "surface": "homepage",
+      "host": "www.gartner.com"
+    },
+    {
+      "category": "Financials",
+      "name": "FactSet (FDS)",
+      "surface": "homepage",
+      "host": "www.factset.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "BXP Inc. (BXP)",
+      "surface": "homepage",
+      "host": "www.bxp.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Pentair (PNR)",
+      "surface": "homepage",
+      "host": "www.pentair.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Cooper Companies (The) (COO)",
+      "surface": "homepage",
+      "host": "www.coopercos.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Align Technology (ALGN)",
+      "surface": "homepage",
+      "host": "www.aligntech.com"
+    },
+    {
+      "category": "Utilities",
+      "name": "AES Corporation (AES)",
+      "surface": "homepage",
+      "host": "www.aes.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Deckers Brands (DECK)",
+      "surface": "homepage",
+      "host": "www.deckers.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Hormel Foods (HRL)",
+      "surface": "homepage",
+      "host": "www.hormelfoods.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "DaVita (DVA)",
+      "surface": "homepage",
+      "host": "www.davita.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Albemarle Corporation (ALB)",
+      "surface": "homepage",
+      "host": "www.albemarle.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Universal Health Services (UHS)",
+      "surface": "homepage",
+      "host": "www.uhs.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Camden Property Trust (CPT)",
+      "surface": "homepage",
+      "host": "www.camdenliving.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Federal Realty Investment Trust (FRT)",
+      "surface": "homepage",
+      "host": "www.federalrealty.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Henry Schein (HSIC)",
+      "surface": "homepage",
+      "host": "www.henryschein.com"
+    },
+    {
+      "category": "Health Care",
+      "name": "Insulet Corporation (PODD)",
+      "surface": "homepage",
+      "host": "www.insulet.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Norwegian Cruise Line Holdings (NCLH)",
+      "surface": "homepage",
+      "host": "www.nclhltd.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "A. O. Smith (AOS)",
+      "surface": "homepage",
+      "host": "www.aosmith.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "MGM Resorts (MGM)",
+      "surface": "homepage",
+      "host": "www.mgmresorts.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Wynn Resorts (WYNN)",
+      "surface": "homepage",
+      "host": "www.wynnresorts.com"
+    },
+    {
+      "category": "Consumer Discretionary",
+      "name": "Aptiv (APTV)",
+      "surface": "homepage",
+      "host": "www.aptiv.com"
+    },
+    {
+      "category": "Materials",
+      "name": "Mosaic Company (The) (MOS)",
+      "surface": "homepage",
+      "host": "www.mosaicco.com"
+    },
+    {
+      "category": "Real Estate",
+      "name": "Alexandria Real Estate Equities (ARE)",
+      "surface": "homepage",
+      "host": "www.are.com"
+    },
+    {
+      "category": "Consumer Staples",
+      "name": "Brown–Forman (BF.B)",
+      "surface": "homepage",
+      "host": "www.brown-forman.com"
+    },
+    {
+      "category": "Communication Services",
+      "name": "Skydance (SKYD)",
+      "surface": "homepage",
+      "host": "www.skydance.com"
+    },
+    {
+      "category": "Industrials",
+      "name": "Ferrovial (FER)",
+      "surface": "homepage",
+      "host": "www.ferrovial.com"
+    }
+  ]
+}
